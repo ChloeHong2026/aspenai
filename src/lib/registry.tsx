@@ -2,34 +2,14 @@
 
 import { useServerInsertedHTML } from "next/navigation";
 import { useState, type ReactNode } from "react";
-import {
-  createGlobalStyle,
-  ServerStyleSheet,
-  StyleSheetManager,
-} from "styled-components";
+import { createGlobalStyle, ServerStyleSheet, StyleSheetManager } from "styled-components";
 
 const GlobalStyle = createGlobalStyle`
-  body {
-    margin: 0;
-    color: #1c1c1c;
-    font-family: system-ui, sans-serif;
-    line-height: 1.5;
-  }
-
-  main {
-    max-width: 45rem;
-    margin-inline: auto;
-    padding: 3rem 1.5rem;
-  }
-
-  h1,
-  p {
-    margin: 0;
-  }
-
-  p {
-    margin-block-start: 0.5rem;
-  }
+  * { box-sizing: border-box; }
+  html { color: var(--ink); background: var(--ivory); }
+  body { margin: 0; font-family: var(--body); font-size: 1rem; line-height: 1.65; }
+  main { display: block; }
+  main:focus { outline: none; }
 `;
 
 export default function StyledComponentsRegistry({ children }: { children: ReactNode }) {
@@ -41,13 +21,7 @@ export default function StyledComponentsRegistry({ children }: { children: React
     return <>{styles}</>;
   });
 
-  const content = (
-    <>
-      <GlobalStyle />
-      {children}
-    </>
-  );
-
+  const content = <><GlobalStyle />{children}</>;
   if (typeof window !== "undefined") return content;
   return <StyleSheetManager sheet={sheet.instance}>{content}</StyleSheetManager>;
 }

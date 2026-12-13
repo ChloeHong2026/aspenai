@@ -1,18 +1,10 @@
 # aspenai
 
-Single-page Aspen AI website starter. Built with Next.js, TypeScript and styled-components.
+Aspen AI website preview in English and Simplified Chinese.
 
-## Run locally
+- [English preview](https://chloehong2026.github.io/aspenai/)
+- [简体中文预览](https://chloehong2026.github.io/aspenai/zh/)
 
-With Node.js 22 and npm installed:
+With Node.js 22, run `npm ci` and `npm run dev` to preview locally. Run `npm run verify` to check both languages and build the static site.
 
-```bash
-npm ci
-npm run dev
-```
-
-Open [localhost:3000](http://localhost:3000). Edit the page text in `src/content/en.json`.
-
-`npm run verify` checks the content and types, then exports a static website to `out/`.
-
-See the [editing guide](docs/EDITING-GUIDE.md) for the GitHub Pages setup and the [original skill](.agents/skills/build-business-website/SKILL.md) for the full website workflow.
+See the [editing guide](docs/EDITING-GUIDE.md) and [website skill](.agents/skills/build-business-website/SKILL.md).

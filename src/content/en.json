@@ -1,4 +1,438 @@
 {
-  "title": "Aspen AI",
-  "description": "Website starter"
+  "shared": {
+    "brand": "Aspen AI",
+    "skip": "Skip to content",
+    "navLabel": "Main navigation",
+    "nav": {
+      "home": "Home",
+      "services": "Services",
+      "solutions": "Solutions",
+      "cases": "Case Studies",
+      "about": "About",
+      "contact": "Contact"
+    },
+    "language": "简体中文",
+    "languageLabel": "Read this page in Chinese",
+    "tagline": "Your External AI Team",
+    "book": "Explore the Enquiry Form",
+    "explore": "Explore Our AI Solutions",
+    "allSolutions": "Explore All AI Solutions",
+    "learn": "Learn More",
+    "readCase": "View the Workflow",
+    "caseProduct": "Explore AI Marketing Engine",
+    "about": "More About Aspen AI",
+    "staging": "Website review preview",
+    "menu": "Menu"
+  },
+  "meta": {
+    "home": "Practical AI agents, workflow automation and ongoing support for Australian businesses.",
+    "services": "AI Services Built Around Your Business",
+    "servicesBody": "Identify where AI can help, build the right workflows and support them as your business evolves.",
+    "solutions": "AI Solutions for Your Business",
+    "solutionsBody": "Find ways to simplify your marketing, customer engagement and everyday operations.",
+    "cases": "AI in Action",
+    "casesBody": "Explore an illustrative content-production workflow."
+  },
+  "products": [
+    {
+      "title": "AI Marketing Engine",
+      "status": "Workflow concept",
+      "description": "Repurpose existing content and deliver brand-aligned assets across marketing channels.",
+      "does": "Turn webinars, livestreams and long-form content into short videos, title and caption options and ready-to-review assets.",
+      "for": "Businesses that regularly create webinars, livestreams or educational content.",
+      "includes": [
+        "Transcript and topic analysis",
+        "Short-form edits using branded video templates",
+        "Title and caption options for review",
+        "Publishing preparation and supported scheduling where agreed"
+      ],
+      "works": "Start with an agreed source recording and brand guide. Review suggested clips before production, then approve the edits and captions before they are queued for publishing.",
+      "applications": [
+        "Turn a webinar into a set of social videos",
+        "Repurpose an education session for multiple platforms"
+      ],
+      "scope": "An initial discussion would confirm the source recording, editorial requirements and approval process."
+    },
+    {
+      "title": "AI Customer Engagement",
+      "status": "Workflow concept",
+      "description": "Organise enquiries and streamline personalised replies and follow-ups.",
+      "does": "Classify incoming enquiries, identify next steps and prepare replies for a team member to review.",
+      "for": "Service businesses that receive recurring customer enquiries and need a consistent follow-up process.",
+      "includes": [
+        "Enquiry classification and response drafts",
+        "Lead qualification criteria",
+        "Human approval and escalation",
+        "Supported booking or CRM connections, where validated"
+      ],
+      "works": "Route enquiries into an agreed inbox or queue. Your team reviews suggested replies and decides how and when to respond. Unusual or sensitive enquiries are escalated.",
+      "applications": [
+        "Triaging a shared enquiries inbox",
+        "Preparing tailored follow-ups after initial contact"
+      ],
+      "scope": "The proposed scope depends on your enquiry channels, review process and systems."
+    },
+    {
+      "title": "AI Business Administration",
+      "status": "Workflow concept",
+      "description": "Bring more structure to client onboarding, document organisation and everyday administration.",
+      "does": "Organise routine steps such as creating records, classifying documents and following up on tasks.",
+      "for": "Service teams that rely on recurring administrative checklists and consistent record keeping.",
+      "includes": [
+        "Onboarding checklists and folder set-up",
+        "Document classification and record updates",
+        "Task tracking and reminders",
+        "Access and exception handling agreed with your team"
+      ],
+      "works": "Map the current procedure and agree on what the workflow can handle. Your team reviews exceptions and approves any sensitive changes.",
+      "applications": [
+        "Set up consistent client folders",
+        "Make recurring onboarding tasks easier to track"
+      ],
+      "scope": "The proposed scope depends on your task list, documents and access controls."
+    },
+    {
+      "title": "AI Professional Service Delivery",
+      "status": "Workflow concept",
+      "description": "Support expert work through structured drafting and human quality review.",
+      "does": "Use your methodology, approved source material and structured instructions to create review-ready documents.",
+      "for": "Professional and knowledge-based businesses whose deliverables require expert judgement.",
+      "includes": [
+        "Structured drafting instructions and templates",
+        "Source material and output checks",
+        "Independent quality review where validated",
+        "Expert review and release approval"
+      ],
+      "works": "Agree on the inputs, quality criteria and review process. Experts check the draft and decide whether it is ready to share.",
+      "applications": [
+        "Preparing a first draft of a repeatable client deliverable",
+        "Applying a consistent internal review checklist"
+      ],
+      "scope": "A pilot would confirm drafting inputs, quality criteria and the review process."
+    },
+    {
+      "title": "AI Business Intelligence",
+      "status": "Workflow concept",
+      "description": "Bring your business data together for structured reporting and performance reviews.",
+      "does": "Explore ways to turn agreed data sources into recurring reports, management summaries and useful performance views.",
+      "for": "Business owners who need a repeatable way to review sales, marketing or operational information.",
+      "includes": [
+        "Reporting needs and key metric definitions",
+        "Data source and accuracy validation",
+        "Dashboard and recurring report design",
+        "Review and interpretation by your team"
+      ],
+      "works": "Assess available data before proposing a pilot. We check sources, definitions and outputs with your team before relying on any report.",
+      "applications": [
+        "Review recurring management metrics",
+        "Prepare sales or marketing summaries"
+      ],
+      "scope": "A pilot would depend on data access, clear definitions and validation."
+    },
+    {
+      "title": "AI Knowledge Management",
+      "status": "Workflow concept",
+      "description": "Make operating procedures, reference materials and internal expertise easier to find and share.",
+      "does": "Organise internal knowledge and explore a searchable reference system for everyday questions and staff onboarding.",
+      "for": "Teams with scattered documents, repeat questions or expertise held by a few people.",
+      "includes": [
+        "Inventory and classification of internal resources",
+        "Document search and staff onboarding resources",
+        "Internal assistant scope where validated",
+        "Access controls and content ownership"
+      ],
+      "works": "Review what your team can access today and identify which resources are suitable. Agree on permissions, then test how users retrieve and verify information.",
+      "applications": [
+        "Make SOPs easier for a new team member to find",
+        "Centralise answers to recurring internal questions"
+      ],
+      "scope": "A pilot would confirm which resources can be included and how access is controlled."
+    }
+  ],
+  "services": [
+    {
+      "title": "AI Strategy & Business Audit",
+      "body": "Understand your processes, identify opportunities and prioritise a practical roadmap. Deliverables may include a workflow assessment, opportunity map and recommended pilot scope."
+    },
+    {
+      "title": "AI Agent & Workflow Implementation",
+      "body": "Design, configure and test AI workflows around your business. We agree on integrations, quality criteria, human approvals, training and handover before implementation."
+    },
+    {
+      "title": "Managed AI Services",
+      "body": "Monitor and maintain agreed workflows, troubleshoot issues and make scoped improvements. Additional development and third-party costs are quoted separately."
+    }
+  ],
+  "caseStudy": {
+    "label": "AI in Action",
+    "sectionTitle": "How a Content Workflow Can Work",
+    "sectionBody": "An illustrative example of how a service business might repurpose a livestream for social channels.",
+    "title": "From a Livestream to Short-Form Content",
+    "description": "A sample workflow for reviewing a recording, selecting clips, preparing brand-aligned edits and checking captions before publishing.",
+    "business": "Marketing content · Illustrative example",
+    "challengeLabel": "The challenge",
+    "challenge": "Coordinating recordings, edits, captions and approvals can create extra work across a team.",
+    "solutionLabel": "The workflow",
+    "solution": "A structured workflow can group transcript review, branded editing, caption options and approval before preparing assets for publishing.",
+    "beforeLabel": "Before",
+    "before": [
+      "Record the livestream",
+      "Select segments and brief the editor",
+      "Review edits and prepare captions",
+      "Organise publishing"
+    ],
+    "afterLabel": "AI-assisted workflow",
+    "after": [
+      "Record and analyse topics",
+      "Select and approve the clips",
+      "Produce branded videos and caption options",
+      "Review quality and prepare publishing"
+    ],
+    "resultsLabel": "What the Workflow Demonstrates",
+    "metrics": [
+      {
+        "value": "One source",
+        "label": "A recording can supply the approved raw material."
+      },
+      {
+        "value": "Human review",
+        "label": "People choose the clips and approve the edits before publishing."
+      }
+    ],
+    "outcomes": [
+      "Use an agreed brand template across the sample outputs.",
+      "Keep clip selection, review and publishing decisions with the team."
+    ],
+    "disclosure": "This is an illustrative workflow. It does not report customer results."
+  },
+  "pricing": {
+    "title": "Flexible Pricing for Your Business",
+    "description": "Pricing depends on your requirements, existing systems, workflow complexity and ongoing support needs.",
+    "cards": [
+      {
+        "title": "One-time Setup",
+        "description": "Design and implement the solution based on an agreed project scope.",
+        "items": [
+          "Business discovery and workflow analysis",
+          "Custom design, configuration and supported integrations",
+          "Testing, training and handover"
+        ],
+        "cta": "Request a Quote"
+      },
+      {
+        "title": "Ongoing Management & Optimisation",
+        "description": "Support agreed workflows as your business evolves.",
+        "items": [
+          "Monitoring and troubleshooting",
+          "Performance reviews",
+          "Scoped improvements and ongoing optimisation"
+        ],
+        "cta": "Discuss Your Requirements"
+      }
+    ],
+    "note": "Third-party software, API usage and additional development may be quoted separately. Pricing, timelines and inclusions are confirmed in a tailored proposal."
+  },
+  "contact": {
+    "title": "Let’s Talk About Your Business",
+    "description": "Tell us a little about your business and the workflow you would like to improve. This information helps prepare for an initial conversation.",
+    "label": "Enquiry",
+    "required": "Required fields are marked with an asterisk.",
+    "fields": {
+      "name": "Name",
+      "email": "Business email",
+      "company": "Company name",
+      "challenge": "Business challenge",
+      "website": "Business website",
+      "industry": "Industry",
+      "team": "Team size",
+      "solution": "Interested solution",
+      "tools": "Current tools and systems",
+      "outcome": "Expected outcome"
+    },
+    "choose": "Select a solution",
+    "more": "Add optional business details",
+    "policy": "This preview only checks your entries in this browser. It does not send or store them. Please avoid entering sensitive information.",
+    "consent": "I understand how this preview handles my entries.",
+    "submit": "Test enquiry",
+    "success": "Your enquiry passed the preview checks. No information was sent or saved.",
+    "reset": "Test another enquiry",
+    "invalid": "Enter your name, company and business challenge to continue."
+  },
+  "productLabels": {
+    "does": "What It Does",
+    "audience": "Who It Is For",
+    "includes": "What’s Included",
+    "works": "How It Works",
+    "applications": "Real Business Applications",
+    "timeline": "Implementation Timeline",
+    "timelineBody": "Pilot milestones and rollout timing depend on your systems, scope and review requirements. We agree on a timeline in the proposal.",
+    "faq": "Frequently Asked Questions",
+    "cta": "Discuss Your Workflow",
+    "back": "All Solutions",
+    "questions": [
+      {
+        "title": "Can it work with our current tools?",
+        "body": "We review your systems and confirm supported integrations during scoping."
+      },
+      {
+        "title": "How is business data handled?",
+        "body": "We agree on the data that can be used, who can access it and when human approval is needed before implementation."
+      },
+      {
+        "title": "What ongoing support is available?",
+        "body": "Monitoring, troubleshooting and scoped improvements can be included in a separately agreed support plan."
+      }
+    ]
+  },
+  "home": {
+    "hero": {
+      "title": "Make AI Work for Your Business.",
+      "body": "We help businesses reduce manual work and improve efficiency through tailored AI agents and workflow automation. Our services cover strategy, implementation and ongoing optimisation."
+    },
+    "position": {
+      "title": "Think of Us as Your External AI Team.",
+      "body": "We work alongside your business to identify opportunities, implement practical AI solutions and continuously improve the way your team works."
+    },
+    "pains": {
+      "title": "What’s Slowing Your Business Down?",
+      "body": "Running a business shouldn’t mean spending most of your time managing repetitive tasks.",
+      "closing": "There may be a better way to work."
+    },
+    "why": {
+      "title": "Why Aspen AI?",
+      "body": "We combine business process expertise, enterprise automation experience and hands-on AI implementation to build solutions that make sense for your business."
+    },
+    "process": {
+      "title": "From Discovery to Automation",
+      "body": "We start by understanding your business. We test and refine each solution before automating at scale, with human oversight where it matters."
+    },
+    "audience": {
+      "title": "Who We Help",
+      "body": "For Australian service-based businesses looking to improve the way they operate and grow."
+    },
+    "responsible": {
+      "title": "Designed for Responsible AI Implementation",
+      "body": "We build in human oversight, data and privacy considerations, quality checks and exception handling. Access, approvals and escalation are agreed during implementation."
+    },
+    "about": {
+      "title": "Practical AI for Everyday Operations",
+      "body": "Aspen AI focuses on practical workflows that fit the way service businesses operate. We start by understanding the work your team does and where it could benefit from AI."
+    },
+    "final": {
+      "title": "Let’s Talk About Your Business",
+      "body": "Discover where AI could make a difference in your everyday operations."
+    },
+    "values": [
+      {
+        "title": "Business First, Technology Second",
+        "body": "We understand your business, people and processes before recommending the right AI solutions."
+      },
+      {
+        "title": "Enterprise Experience, Practical Solutions",
+        "body": "We apply enterprise automation experience to the everyday challenges of service-based businesses."
+      },
+      {
+        "title": "Built to Evolve with Your Business",
+        "body": "Flexible workflows make it easier to improve and adapt as your needs evolve."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Discover",
+        "body": "Understand your goals, current workflows and opportunities for AI."
+      },
+      {
+        "title": "Design",
+        "body": "Shape a solution around your requirements, systems and processes."
+      },
+      {
+        "title": "Pilot",
+        "body": "Test with a focused pilot in a real business environment."
+      },
+      {
+        "title": "Validate & Refine",
+        "body": "Review quality and business impact, then adjust based on feedback."
+      },
+      {
+        "title": "Automate",
+        "body": "Roll out validated workflows with approvals and exception handling."
+      },
+      {
+        "title": "Optimise",
+        "body": "Monitor performance and improve the workflow as needs evolve."
+      }
+    ],
+    "segments": [
+      "Professional services",
+      "Education and training",
+      "Coaching and consulting",
+      "Marketing and creative agencies",
+      "Knowledge-based SMEs"
+    ],
+    "painCards": [
+      {
+        "title": "Too Much Manual Work",
+        "body": "Your team spends valuable time on repetitive administrative tasks."
+      },
+      {
+        "title": "Missed Opportunities",
+        "body": "Customer enquiries and follow-ups are difficult to manage consistently."
+      },
+      {
+        "title": "Disconnected Processes",
+        "body": "Your systems and documents do not work together efficiently."
+      },
+      {
+        "title": "Difficulty Scaling",
+        "body": "Growth can mean more workload and higher operating costs."
+      }
+    ]
+  },
+  "about": {
+    "title": "Practical AI, Built Around Your Business",
+    "description": "We bring together business experience, automation expertise and hands-on implementation to help teams find better ways of working.",
+    "storyTitle": "From Business Needs to AI Workflows",
+    "story": [
+      "Aspen AI’s approach starts with the recurring work that service businesses need to deliver, such as preparing content, answering enquiries and handling administration.",
+      "We design workflows around existing processes, with quality checks and human approval at the steps that matter."
+    ],
+    "expertiseTitle": "Where Business Meets Technology",
+    "expertise": [
+      {
+        "title": "Enterprise Automation Experience",
+        "body": "Marketing automation, business process design, workflow optimisation and cross-functional delivery."
+      },
+      {
+        "title": "Hands-on Business Ownership",
+        "body": "Practical experience in everyday operations, customer engagement and service delivery."
+      },
+      {
+        "title": "AI Workflow Design & Implementation",
+        "body": "Designing, testing and refining AI-assisted workflows with human oversight and quality checks."
+      }
+    ],
+    "principlesTitle": "Our Principles",
+    "principles": [
+      {
+        "title": "Business First",
+        "body": "Start with business needs and meaningful outcomes."
+      },
+      {
+        "title": "Practical Implementation",
+        "body": "Fit solutions into the way your team works."
+      },
+      {
+        "title": "Human Oversight",
+        "body": "Maintain quality checks and clear accountability."
+      },
+      {
+        "title": "Continuous Improvement",
+        "body": "Test, learn and adjust as needs evolve."
+      }
+    ],
+    "visionTitle": "Making AI More Accessible to Businesses",
+    "vision": "Our vision is to give businesses practical access to AI through an external implementation partner, without having to build an entire in-house AI team.",
+    "ctaTitle": "Let’s Explore What AI Can Do for Your Business",
+    "ctaBody": "Whether you are exploring AI or improving an existing workflow, we can help identify opportunities and plan the next steps."
+  }
 }
