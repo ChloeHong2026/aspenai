@@ -1,0 +1,65 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Configure Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - run: npm ci
+
+      # Custom domain (public/CNAME) → site lives at the root ("").
+      # Otherwise use the project-site path GitHub reports (e.g. /my-site).
+      - name: Work out base path
+        id: base
+        env:
+          PAGES_PATH: ${{ steps.pages.outputs.base_path }}
+        run: |
+          if [ -s public/CNAME ]; then echo "path=" >> "$GITHUB_OUTPUT"; else echo "path=$PAGES_PATH" >> "$GITHUB_OUTPUT"; fi
+
+      - run: npm run typecheck
+
+      - name: Build static site
+        run: npm run build
+        env:
+          PAGES_BASE_PATH: ${{ steps.base.outputs.path }}
+          # Optional: Settings › Secrets and variables › Actions › Variables.
+          NEXT_PUBLIC_FORM_ENDPOINT: ${{ vars.FORM_ENDPOINT }}
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

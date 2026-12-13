@@ -1,0 +1,62 @@
+name: Check pull request
+
+# Runs on every PR into main: the content must be valid and the site must build.
+# Merging is what deploys (see deploy.yml).
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pr-check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Content and type check
+        run: npm run check
+
+      - name: Build static site
+        env:
+          REPO: ${{ github.event.repository.name }}
+        run: |
+          # Same base path as the deploy: root for a custom domain, else /<repo>.
+          if [ -s public/CNAME ]; then export PAGES_BASE_PATH=""; else export PAGES_BASE_PATH="/$REPO"; fi
+          npm run build
+
+      - name: Summarise what changed
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          files=$(git diff --name-only "$BASE"...HEAD)
+          code=$(echo "$files" | grep -vE '^(src/content/|public/images/)' || true)
+          {
+            echo "### Changed files"
+            echo "$files" | sed 's/^/- `/; s/$/`/'
+            if [ -n "$code" ]; then
+              echo
+              echo "> [!WARNING]"
+              echo "> This PR changes more than content and images — review the code changes carefully."
+            else
+              echo
+              echo "✅ Content and images only."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ -n "$code" ]; then
+            echo "$code" | while read -r f; do echo "::warning file=$f::Non-content file changed"; done
+          fi
