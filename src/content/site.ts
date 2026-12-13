@@ -1,0 +1,41 @@
+export const solutionIds = [
+  "ai-marketing-engine",
+  "ai-customer-engagement",
+  "ai-business-administration",
+  "ai-professional-service-delivery",
+  "ai-business-intelligence",
+  "ai-knowledge-management",
+] as const;
+
+export type SolutionId = (typeof solutionIds)[number];
+export type SolutionPath = `/solutions/${SolutionId}/`;
+
+export const casePath = "/case-studies/livestream-content-workflow/" as const;
+
+export const navigation = {
+  home: "/",
+  services: "/services/",
+  solutions: "/solutions/",
+  cases: "/case-studies/",
+  about: "/about/",
+  contact: "/contact/",
+} as const;
+
+export const solutionPaths = solutionIds.map((id): SolutionPath => `/solutions/${id}/`);
+export const paths = [...Object.values(navigation), ...solutionPaths, casePath];
+export type Path = (typeof paths)[number];
+
+export function staticParams() {
+  return paths.map((path) => ({ segments: path.split("/").filter(Boolean) }));
+}
+
+export function solutionAt(path: Path) {
+  return solutionIds[solutionPaths.indexOf(path as SolutionPath)];
+}
+
+export const heroImage = "/images/brand/aspen-architecture.webp";
+
+export function enquiryHref(locale: "en" | "zh", solution?: SolutionId) {
+  const path = locale === "en" ? navigation.contact : `/zh${navigation.contact}`;
+  return solution ? `${path}?solution=${solution}` : path;
+}

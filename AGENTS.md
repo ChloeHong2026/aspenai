@@ -1,8 +1,8 @@
 # Aspen AI website
 
-This repository contains an English single-page Next.js starter that exports to GitHub Pages. The original website skill and templates live in `.agents/skills/build-business-website/`.
+This Next.js static site contains a bilingual review preview in English and Simplified Chinese. The original website skill and templates live in `.agents/skills/build-business-website/`.
 
-- Edit page text in `src/content/en.json`.
-- Put future images under `public/images/` and account for Next.js's configured GitHub Pages base path when rendering them.
-- Run `npm run verify` before opening a pull request. It checks content, TypeScript and the static build.
-- Propose website updates through a pull request targeting `main`. When GitHub Pages is enabled, the deployment workflow publishes after a merge to `main`.
+- Edit text in `src/content/en.json` and `src/content/zh.json`. Keep the same keys and list lengths in both files.
+- Put images under `public/images/` and use the base-path helper in `src/lib/asset.ts`.
+- Run `npm run verify` before opening a pull request. The deployment workflow publishes merges to `main`.
+- Keep unpublished case evidence, client data and internal commercial assumptions out of the public repository. The preview uses an illustrative workflow and a local-only enquiry demo.
