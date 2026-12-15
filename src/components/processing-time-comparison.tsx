@@ -19,6 +19,10 @@ export function duration(locale: Locale, value: number, unit: "hour" | "minute")
   return new Intl.NumberFormat(htmlLang[locale], { style: "unit", unit, unitDisplay: "long" }).format(value);
 }
 
+export function processingTimeReduction(locale: Locale, beforeMinutes: number, afterMinutes: number) {
+  return new Intl.NumberFormat(htmlLang[locale], { style: "percent" }).format(1 - afterMinutes / beforeMinutes);
+}
+
 export function ProcessingTimeComparison({ id, locale, timing, manual, ai, review, showTotal }: {
   id: string;
   locale: Locale;
@@ -31,8 +35,7 @@ export function ProcessingTimeComparison({ id, locale, timing, manual, ai, revie
   const assistedMinutes = ai.minutes + review.minutes;
   const aiTime = duration(locale, ai.minutes, "minute");
   const reviewTime = duration(locale, review.minutes, "minute");
-  const reduction = new Intl.NumberFormat(htmlLang[locale], { style: "percent" })
-    .format(1 - assistedMinutes / manual.minutes);
+  const reduction = processingTimeReduction(locale, manual.minutes, assistedMinutes);
 
   return (
     <section className="band band--compact processing-impact" aria-labelledby={id}>

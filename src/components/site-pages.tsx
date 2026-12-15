@@ -164,7 +164,7 @@ export function CasesPage({ locale, t }: Localized) {
   return (
     <>
       <PageHero title={t.meta.cases} body={t.meta.casesBody} label={t.shared.nav.cases} />
-      <OnboardingFeature locale={locale} t={t} />
+      <OnboardingFeature locale={locale} t={t} showTimeSummary />
       <FeaturedCase locale={locale} t={t} />
       <Closing locale={locale} t={t} />
     </>

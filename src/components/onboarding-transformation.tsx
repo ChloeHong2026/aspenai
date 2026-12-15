@@ -1,8 +1,31 @@
-import { duration, ProcessingTimeComparison } from "./processing-time-comparison";
+import Link from "next/link";
+import { onboardingCasePath } from "@/content/site";
+import { localePath } from "@/i18n";
+import { duration, ProcessingTimeComparison, processingTimeReduction } from "./processing-time-comparison";
 import type { Localized } from "./site-ui";
 import { WorkflowDeliverable } from "./workflow-deliverable";
 
 const estimatedMinutes = { manual: 8 * 60, aiUpperBound: 10, review: 30 };
+export const onboardingImpactId = "onboarding-impact-title";
+
+export function OnboardingTimeSummary({ locale, t }: Localized) {
+  const { timing, impactLink } = t.onboardingCase;
+  const afterMinutes = estimatedMinutes.aiUpperBound + estimatedMinutes.review;
+  const manual = duration(locale, estimatedMinutes.manual / 60, "hour");
+  const after = duration(locale, afterMinutes, "minute");
+  const reduction = processingTimeReduction(locale, estimatedMinutes.manual, afterMinutes);
+  return (
+    <div className="case-time-summary">
+      <p className="eyebrow">{timing.eyebrow}</p>
+      <dl>
+        <div><dt>{timing.traditional}</dt><dd>{timing.chartEstimate.replace("{time}", manual)}</dd></div>
+        <div><dt>{timing.summaryAfter}</dt><dd>{timing.chartEstimate.replace("{time}", after)}</dd></div>
+      </dl>
+      <p className="case-time-summary__reduction">{timing.reduction.replace("{percent}", reduction)}</p>
+      <Link className="text-link" href={`${localePath(locale, onboardingCasePath)}#${onboardingImpactId}`}>{impactLink}</Link>
+    </div>
+  );
+}
 
 export function OnboardingTransformation({ locale, t }: Localized) {
   const { transformation, resources, timing } = t.onboardingCase;
@@ -49,7 +72,7 @@ export function OnboardingTransformation({ locale, t }: Localized) {
         </div>
       </section>
       <ProcessingTimeComparison
-        id="onboarding-impact-title"
+        id={onboardingImpactId}
         locale={locale}
         timing={timing}
         manual={{ minutes: estimatedMinutes.manual, label: timing.approximately.replace("{time}", manualTime) }}

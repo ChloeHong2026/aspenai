@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { customerEngagementPath, onboardingCasePath } from "@/content/site";
 import { localePath } from "@/i18n";
-import { OnboardingTransformation } from "./onboarding-transformation";
+import { onboardingImpactId, OnboardingTimeSummary, OnboardingTransformation } from "./onboarding-transformation";
 import { Closing, PageHero, SectionIntro, WorkflowFigure, type Localized } from "./site-ui";
 
 function OnboardingComparison({ t }: Pick<Localized, "t">) {
@@ -14,7 +14,7 @@ function OnboardingComparison({ t }: Pick<Localized, "t">) {
   );
 }
 
-export function OnboardingFeature({ locale, t }: Localized) {
+export function OnboardingFeature({ locale, t, showTimeSummary = false }: Localized & { showTimeSummary?: boolean }) {
   const feature = t.home.featuredCase;
   const c = t.onboardingCase;
   return (
@@ -29,6 +29,7 @@ export function OnboardingFeature({ locale, t }: Localized) {
             <ul className="check-list case-benefits">
               {feature.benefits.map(benefit => <li key={benefit}>{benefit}</li>)}
             </ul>
+            {showTimeSummary && <OnboardingTimeSummary locale={locale} t={t} />}
             <div className="actions">
               <Link className="button button--dark" href={localePath(locale, onboardingCasePath)}>{feature.cta}</Link>
             </div>
@@ -48,7 +49,7 @@ export function OnboardingCasePage({ locale, t }: Localized) {
   return (
     <>
       <PageHero title={c.title} body={c.description} label={c.label}>
-        <a className="button button--gold" href="#onboarding-impact-title">{c.impactLink}</a>
+        <a className="button button--gold" href={`#${onboardingImpactId}`}>{c.impactLink}</a>
         <Link className="button button--outline" href={localePath(locale, customerEngagementPath)}>{c.cta}</Link>
       </PageHero>
       <section className="band band--compact">
