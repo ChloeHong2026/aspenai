@@ -48,6 +48,7 @@ export function OnboardingCasePage({ locale, t }: Localized) {
   return (
     <>
       <PageHero title={c.title} body={c.description} label={c.label}>
+        <a className="button button--gold" href="#onboarding-impact-title">{c.impactLink}</a>
         <Link className="button button--outline" href={localePath(locale, customerEngagementPath)}>{c.cta}</Link>
       </PageHero>
       <section className="band band--compact">

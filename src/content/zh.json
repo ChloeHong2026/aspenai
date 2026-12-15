@@ -506,6 +506,7 @@
     "beforeLabel": "手动服务启动流程",
     "afterLabel": "AI 辅助服务启动流程",
     "cta": "了解 AI 客户互动",
+    "impactLink": "查看预计节省的时间",
     "business": "Aspen Careers",
     "relationship": "Aspen Sync 创始人曾经营 Aspen Careers。",
     "transformation": {
@@ -544,7 +545,7 @@
       "chartAfter": "改造后",
       "chartEstimate": "约 {time}",
       "reduction": "总处理时间估算减少约 {percent}",
-      "disclosure": "以上耗时由创始人估算。改造后的总耗时按 AI 处理上限 {ai} 加上专业审核 {review} 计算。两种方式的交付内容是否等同，以及实际用时，仍待验证。"
+      "disclosure": "以上为创始人对每位客户总处理时间的估算。改造后按 AI 处理上限 {ai} 加上专业审核 {review} 计算。实际人工投入、实测处理时间及两种流程的交付内容是否等同，仍待核实。"
     }
   },
   "customerEngagement": {

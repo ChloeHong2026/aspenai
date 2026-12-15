@@ -506,6 +506,7 @@
     "beforeLabel": "Manual Onboarding",
     "afterLabel": "AI-Assisted Onboarding",
     "cta": "Explore AI Customer Engagement",
+    "impactLink": "See Estimated Time Savings",
     "business": "Aspen Careers",
     "relationship": "Aspen Sync’s founder has run Aspen Careers.",
     "transformation": {
@@ -544,7 +545,7 @@
       "chartAfter": "After",
       "chartEstimate": "≈ {time}",
       "reduction": "Estimated reduction in total processing time of about {percent}",
-      "disclosure": "These are founder estimates. The after total uses {ai} as a planning upper bound for AI processing, plus {review} for professional review. Equivalent deliverables and measured times are pending verification."
+      "disclosure": "These founder estimates compare total processing time per client. The after estimate uses {ai} as an upper bound for the AI run and {review} for professional review. Total staff time, measured processing times and equivalence of deliverables still need to be verified."
     }
   },
   "customerEngagement": {

@@ -1,11 +1,14 @@
-import { duration, ProcessingTimeComparison, readReviewTiming } from "./processing-time-comparison";
+import { duration, ProcessingTimeComparison } from "./processing-time-comparison";
 import type { Localized } from "./site-ui";
 import { WorkflowDeliverable } from "./workflow-deliverable";
 
-const reviewTiming = readReviewTiming(process.env.ASPENSYNC_ONBOARDING_REVIEW_MINUTES);
+const estimatedMinutes = { manual: 8 * 60, aiUpperBound: 10, review: 30 };
 
 export function OnboardingTransformation({ locale, t }: Localized) {
   const { transformation, resources, timing } = t.onboardingCase;
+  const manualTime = duration(locale, estimatedMinutes.manual / 60, "hour");
+  const aiTime = timing.under.replace("{time}", duration(locale, estimatedMinutes.aiUpperBound, "minute"));
+  const reviewTime = duration(locale, estimatedMinutes.review, "minute");
   return (
     <>
       <section className="band band--compact" aria-labelledby="onboarding-transformation-title">
@@ -14,11 +17,9 @@ export function OnboardingTransformation({ locale, t }: Localized) {
           <div className="workflow-transformation">
             <div className="workflow-transformation__manual">
               <h3>{transformation.beforeTitle}</h3>
-              {reviewTiming && (
-                <p className="workflow-transformation__estimate">
-                  {timing.estimated} · {timing.approximately.replace("{time}", duration(locale, reviewTiming.manual / 60, "hour"))}
-                </p>
-              )}
+              <p className="workflow-transformation__estimate">
+                {timing.estimated} · {timing.approximately.replace("{time}", manualTime)}
+              </p>
               <ol>
                 {transformation.manualTasks.map(task => <li key={task}>{task}</li>)}
               </ol>
@@ -32,37 +33,29 @@ export function OnboardingTransformation({ locale, t }: Localized) {
                 </li>
                 <li>
                   <h4>{transformation.triggerTitle}</h4>
-                  {reviewTiming && (
-                    <p className="workflow-transformation__estimate">
-                      {timing.estimated} · {timing.under.replace("{time}", duration(locale, reviewTiming.ai, "minute"))}
-                    </p>
-                  )}
+                  <p className="workflow-transformation__estimate">{timing.estimated} · {aiTime}</p>
                   <WorkflowDeliverable kind="folder" title={transformation.workspaceTitle} note={transformation.workspaceNote} items={resources} />
                 </li>
                 <li className="workflow-transformation__approval">
                   <h4>{transformation.reviewTitle}</h4>
                   <p>{transformation.reviewBody}</p>
-                  {reviewTiming && (
-                    <p className="workflow-transformation__estimate">
-                      {timing.estimated} · {timing.approximately.replace("{time}", duration(locale, reviewTiming.review, "minute"))}
-                    </p>
-                  )}
+                  <p className="workflow-transformation__estimate">
+                    {timing.estimated} · {timing.approximately.replace("{time}", reviewTime)}
+                  </p>
                 </li>
               </ol>
             </div>
           </div>
         </div>
       </section>
-      {reviewTiming && (
-        <ProcessingTimeComparison
-          id="onboarding-impact-title"
-          locale={locale}
-          timing={timing}
-          manual={{ minutes: reviewTiming.manual, label: duration(locale, reviewTiming.manual / 60, "hour") }}
-          ai={{ minutes: reviewTiming.ai, label: timing.under.replace("{time}", duration(locale, reviewTiming.ai, "minute")) }}
-          review={{ minutes: reviewTiming.review, label: duration(locale, reviewTiming.review, "minute") }}
-        />
-      )}
+      <ProcessingTimeComparison
+        id="onboarding-impact-title"
+        locale={locale}
+        timing={timing}
+        manual={{ minutes: estimatedMinutes.manual, label: timing.approximately.replace("{time}", manualTime) }}
+        ai={{ minutes: estimatedMinutes.aiUpperBound, label: aiTime }}
+        review={{ minutes: estimatedMinutes.review, label: timing.approximately.replace("{time}", reviewTime) }}
+      />
     </>
   );
 }
