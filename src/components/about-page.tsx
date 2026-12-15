@@ -7,7 +7,6 @@ import { InfoGrid, type Localized } from "./site-ui";
 
 export function AboutPage({ locale, t }: Localized) {
   const { story, founder, belief, mission } = t.about;
-  const [storyLead, ...storyParagraphs] = story.paragraphs;
 
   return (
     <>
@@ -18,9 +17,14 @@ export function AboutPage({ locale, t }: Localized) {
             <h1 id="about-story-title">{story.title}</h1>
           </div>
           <div className="about-story__copy">
-            <p className="about-story__lead">{storyLead}</p>
-            {storyParagraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
-            <p className="about-story__author">{founder.name}</p>
+            <p className="about-story__lead">{story.lead}</p>
+            <p>{story.background}</p>
+            <p className="about-story__question">{story.questionLead} <strong>{story.question}</strong></p>
+            {story.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+            <p className="about-story__signature">
+              <strong>{founder.name}</strong><br />
+              <span>{founder.role}</span>
+            </p>
           </div>
         </div>
       </section>

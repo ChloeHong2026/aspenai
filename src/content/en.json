@@ -337,12 +337,14 @@
     "story": {
       "label": "Our Story",
       "title": "Built from real business challenges.",
+      "lead": "Aspen Sync brings together two important parts of my professional journey: my experience in enterprise automation at Telstra and my experience as the founder of Aspen Careers, an Australian career coaching business.",
+      "background": "Working in a large corporate environment has given me hands-on experience in automation, workflow design and process optimisation. Building and running Aspen Careers has given me a firsthand understanding of the challenges of growing a business, managing customers and delivering high-quality services.",
+      "questionLead": "As my business grew, I kept asking myself the same question:",
+      "question": "how could I grow my business without constantly increasing my workload?",
       "paragraphs": [
-        "Aspen Sync began with a question I kept asking myself as a business owner. How could my business keep growing without constantly adding people and work?",
-        "As my business grew, marketing, customer communication, administration and repetitive service tasks took more of my time. That left less room to think strategically, create and have meaningful conversations with customers.",
-        "I began rethinking how my business operated. I brought AI into everyday workflows and gradually developed, tested and refined approaches across different parts of the business.",
-        "That experience showed me the bigger opportunity in AI. It could help me redesign how the whole business worked.",
-        "That is why I founded Aspen Sync."
+        "Drawing on my automation experience, I began integrating AI into everyday business operations, from marketing and customer engagement to administration and service delivery.",
+        "Through this experience, I realised that AI is not just about completing tasks faster. It is an opportunity to rethink how an entire business operates and grows.",
+        "I founded Aspen Sync to help other businesses benefit from practical AI and enterprise-level automation without having to build their own internal AI team."
       ]
     },
     "founder": {

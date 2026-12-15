@@ -368,14 +368,18 @@ html[lang="zh-CN"] .home-hero h1 { max-width: 13ch; }
 .about-story h1 { max-width: 14ch; font-size: clamp(3rem, 5.9vw, 6rem); text-wrap: balance; }
 .about-story__copy { color: var(--charcoal); max-width: 63ch; }
 .about-story__lead {
-  margin-block-end: 1.2rem;
-  padding-inline-start: 1.1rem;
-  border-inline-start: 2px solid var(--bronze);
   color: var(--ink);
   font-size: clamp(1.05rem, 1.7vw, 1.3rem);
   line-height: 1.55;
 }
-.about-story__author { color: var(--bronze-text); font-weight: 680; }
+.about-story__question {
+  margin-block: 1.15rem;
+  padding-inline-start: 1.1rem;
+  border-inline-start: 2px solid var(--bronze);
+  color: var(--ink);
+}
+.about-story__signature { margin-block-start: 1.25rem; color: var(--bronze-text); }
+.about-story__signature span { font-size: .9rem; }
 .about-founder__layout { align-items: center; }
 .about-founder__portrait { width: min(100%, 27rem); }
 .about-founder__portrait img { display: block; width: 100%; height: auto; border-radius: .45rem; }
