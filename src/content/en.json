@@ -93,16 +93,16 @@
   ],
   "caseStudy": {
     "label": "AI in Action",
-    "sectionTitle": "How a Content Workflow Can Work",
-    "sectionBody": "An illustrative example of how a service business might repurpose a livestream for social channels.",
-    "title": "From a Livestream to Short-Form Content",
-    "description": "A sample workflow for reviewing a recording, selecting clips, preparing brand-aligned edits and checking captions before publishing.",
-    "business": "Marketing content · Illustrative example",
+    "sectionTitle": "Livestream Content Repurposing",
+    "sectionBody": "How Aspen Careers uses a source recording to create short videos for social channels.",
+    "title": "From One Livestream to Around 20 Short Videos",
+    "description": "The Aspen Careers workflow goes from reviewing a livestream and selecting clips to preparing branded edits and checking captions before publishing.",
+    "business": "Aspen Careers",
     "challengeLabel": "The challenge",
     "challenge": "Coordinating recordings, edits, captions and approvals can create extra work across a team.",
     "solutionLabel": "The workflow",
     "solution": "A structured workflow can group transcript review, branded editing, caption options and approval before preparing assets for publishing.",
-    "beforeLabel": "Before",
+    "beforeLabel": "Manual production steps",
     "before": [
       "Record the livestream",
       "Select segments and brief the editor",
@@ -116,11 +116,11 @@
       "Produce branded videos and caption options",
       "Review quality and prepare publishing"
     ],
-    "resultsLabel": "What the Workflow Demonstrates",
+    "resultsLabel": "Output and Review",
     "metrics": [
       {
-        "value": "One source",
-        "label": "A recording can supply the approved raw material."
+        "value": "Around 20",
+        "label": "Short videos from one livestream, as reported by the founder."
       },
       {
         "value": "Human review",
@@ -131,7 +131,7 @@
       "Use an agreed brand template across the sample outputs.",
       "Keep clip selection, review and publishing decisions with the team."
     ],
-    "disclosure": "This is an illustrative workflow. It does not report customer results."
+    "disclosure": "The approximate video count comes from the Aspen Careers founder."
   },
   "pricing": {
     "title": "Flexible Pricing for Your Business",
@@ -596,11 +596,7 @@
     "workflowBody": "Your team reviews content before it moves to publishing preparation. Performance insights inform the next round of planning.",
     "case": {
       "label": "Featured Case Study",
-      "business": "Aspen Careers",
-      "title": "From One Livestream to Short Videos",
-      "reviewTitle": "From One Livestream to Around {clips} Short Videos",
       "body": "One example of the wider AI Marketing Engine. The Aspen Careers workflow starts with a source recording, then moves through clip selection, branded edits, captions and human review.",
-      "reviewNote": "The clip count is founder-reported and pending approval for publication.",
       "cta": "Read the Case Study"
     }
   },

@@ -93,16 +93,16 @@
   ],
   "caseStudy": {
     "label": "AI 应用实践",
-    "sectionTitle": "内容工作流程如何运作",
-    "sectionBody": "通过一个示例，了解服务型企业如何把一场直播整理为适合社交渠道的内容。",
-    "title": "从直播到短视频内容",
-    "description": "这个示例展示如何审核录制内容、筛选片段、制作符合品牌要求的短视频，并在发布前核对文案。",
-    "business": "营销内容 · 流程示例",
+    "sectionTitle": "直播内容再利用",
+    "sectionBody": "看看 Aspen Careers 如何把一段直播录像制作成适合社交平台的短视频。",
+    "title": "从一场直播到约 20 条短视频",
+    "description": "Aspen Careers 的流程从审阅直播录像和筛选片段开始，再完成符合品牌规范的剪辑，并在发布前核对字幕与文案。",
+    "business": "Aspen Careers",
     "challengeLabel": "面临的挑战",
     "challenge": "在团队中协调录制、剪辑、文案和审批，会带来额外的工作。",
     "solutionLabel": "实施流程",
     "solution": "可以将转录审核、品牌化剪辑、文案选项和审批整合到流程中，再准备发布素材。",
-    "beforeLabel": "原流程",
+    "beforeLabel": "手动制作步骤",
     "before": [
       "录制直播",
       "筛选片段并交接剪辑需求",
@@ -116,11 +116,11 @@
       "制作品牌化视频及文案选项",
       "人工检查质量并准备发布"
     ],
-    "resultsLabel": "这个流程展示了什么",
+    "resultsLabel": "产出与审核",
     "metrics": [
       {
-        "value": "同一份素材",
-        "label": "从已批准的录制素材开始。"
+        "value": "约 20 条",
+        "label": "一场直播产出的短视频数量，由创始人提供。"
       },
       {
         "value": "人工审核",
@@ -131,7 +131,7 @@
       "使用已确认的品牌模板制作示例内容。",
       "由团队负责片段筛选、审核和发布决策。"
     ],
-    "disclosure": "这是流程示例，未引用客户成果。"
+    "disclosure": "短视频数量为 Aspen Careers 创始人提供的约数。"
   },
   "pricing": {
     "title": "按业务需求灵活报价",
@@ -596,11 +596,7 @@
     "workflowBody": "内容进入发布准备前由团队审核。发布后的成效分析为下一轮策划提供参考。",
     "case": {
       "label": "精选案例",
-      "business": "Aspen Careers",
-      "title": "从一场直播到多条短视频",
-      "reviewTitle": "从一场直播到约 {clips} 条短视频",
       "body": "这是 AI 营销内容引擎的一项具体应用。Aspen Careers 的流程从一段直播录制出发，依次筛选片段、制作符合品牌规范的剪辑、准备配文，并由人工审核。",
-      "reviewNote": "短视频数量由创始人提供，发布前待批准。",
       "cta": "阅读案例"
     }
   },
