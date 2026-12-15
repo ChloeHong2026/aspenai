@@ -4,7 +4,7 @@ import { casePath, enquiryHref, heroImage, navigation, solutionIds, solutionPath
 import { localePath } from "@/i18n";
 import { asset } from "@/lib/asset";
 import EnquiryForm from "./enquiry-form";
-import { CustomerEngagementSections } from "./customer-engagement";
+import { SolutionOverview } from "./solution-overview";
 import { OnboardingFeature } from "./onboarding-case";
 import {
   BookLink, Closing, InfoGrid, PageHero, SectionIntro, SolutionCards, WorkflowFigure, type Localized,
@@ -34,7 +34,7 @@ export function HomePage({ locale, t }: Localized) {
       <section id="ai-solutions" className="band band--sand">
         <div className="wrap">
           <SectionIntro title={h.useCases.title} body={h.useCases.body} />
-          <SolutionCards locale={locale} t={t} useCases={h.useCases.cards} />
+          <SolutionCards locale={locale} t={t} />
         </div>
       </section>
 
@@ -232,49 +232,13 @@ function Pricing({ locale, t, id }: Localized & { id: SolutionId }) {
 export function ProductPage({ locale, t, id }: Localized & { id: SolutionId }) {
   const product = t.products[solutionIds.indexOf(id)];
   const label = t.productLabels;
-  const administration = id === "ai-business-administration" ? t.businessAdministration : undefined;
   return (
     <>
-      <PageHero title={administration?.headline ?? product.title} body={product.description} label={administration ? product.title : product.status}>
-        <Link className="button button--gold" href={enquiryHref(locale, id)}>{administration?.cta ?? label.cta}</Link>
+      <PageHero title={t.solutionDetails[id].headline} body={product.description} label={product.title} light>
+        <Link className="button button--gold" href={enquiryHref(locale, id)}>{id === "ai-business-administration" ? t.businessAdministration.cta : label.cta}</Link>
         <Link className="button button--outline" href={localePath(locale, navigation.solutions)}>{label.back}</Link>
       </PageHero>
-      {id === "ai-customer-engagement" ? (
-        <CustomerEngagementSections locale={locale} t={t} />
-      ) : (
-        <>
-          <section className="band">
-            <div className="wrap split">
-              <div><h2>{label.does}</h2><p>{product.does}</p></div>
-              <div><h2>{label.audience}</h2><p>{product.for}</p></div>
-            </div>
-          </section>
-          <section className="band band--sand">
-            <div className="wrap split">
-              <div><h2>{label.includes}</h2><ul className="check-list">{product.includes.map(item => <li key={item}>{item}</li>)}</ul></div>
-              <div><h2>{label.works}</h2><p>{product.works}</p><p className="scope-note">{product.scope}</p></div>
-            </div>
-          </section>
-          {administration ? (
-            <section className="band band--compact">
-              <div className="wrap editorial">
-                <SectionIntro title={administration.featureTitle} label={administration.featureLabel} body={administration.featureBody} />
-                <div className="administration-benefits">
-                  <h3>{administration.benefitsTitle}</h3>
-                  <ul className="check-list">{administration.benefits.map(item => <li key={item}>{item}</li>)}</ul>
-                </div>
-              </div>
-            </section>
-          ) : (
-            <section className="band band--compact">
-              <div className="wrap editorial">
-                <h2>{label.applications}</h2>
-                <ul className="check-list">{product.applications.map(item => <li key={item}>{item}</li>)}</ul>
-              </div>
-            </section>
-          )}
-        </>
-      )}
+      <SolutionOverview locale={locale} t={t} id={id} />
       <Pricing locale={locale} t={t} id={id} />
       <section className="band band--compact">
         <div className="wrap editorial">
@@ -290,22 +254,6 @@ export function ProductPage({ locale, t, id }: Localized & { id: SolutionId }) {
         </div>
       </section>
       <Closing locale={locale} t={t} solution={id} />
-    </>
-  );
-}
-
-export function AboutPage({ locale, t }: Localized) {
-  const a = t.about;
-  return (
-    <>
-      <PageHero title={a.title} body={a.description} label={t.shared.nav.about} />
-      <section className="band"><div className="wrap editorial"><h2>{a.storyTitle}</h2><div>{a.story.map(paragraph => <p key={paragraph}>{paragraph}</p>)}</div></div></section>
-      <section className="band band--sand"><div className="wrap"><SectionIntro title={a.expertiseTitle} /><InfoGrid items={a.expertise} /></div></section>
-      <section className="band"><div className="wrap"><SectionIntro title={a.principlesTitle} /><InfoGrid items={a.principles} columns={4} /></div></section>
-      <section className="band band--sand"><div className="wrap editorial"><h2>{a.visionTitle}</h2><p>{a.vision}</p></div></section>
-      <Closing locale={locale} t={t} title={a.ctaTitle} body={a.ctaBody}>
-        <Link className="button button--outline" href={localePath(locale, navigation.solutions)}>{t.shared.explore}</Link>
-      </Closing>
     </>
   );
 }

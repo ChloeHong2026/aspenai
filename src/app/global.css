@@ -144,6 +144,13 @@ html[lang="zh-CN"] .home-hero h1 { max-width: 13ch; }
 .page-hero .wrap { position: relative; z-index: 1; }
 .page-hero h1 { font-size: clamp(3rem, 6vw, 5.9rem); max-width: 16ch; }
 .page-hero .hero-copy { max-width: 40rem; }
+.page-hero--light { background: var(--paper); color: var(--ink); }
+.page-hero--light h1 { max-width: 20ch; }
+.page-hero--light .eyebrow { color: var(--bronze-text); }
+.page-hero--light .hero-copy { color: var(--charcoal); }
+.page-hero--light .button--outline { color: var(--ink); border-color: var(--bronze); }
+.page-hero--light .button--outline:hover { background: var(--sand); }
+.page-hero--light :focus-visible { outline-color: var(--bronze-text); }
 
 .band { padding-block: clamp(3.7rem, 7vw, 7.2rem); }
 .band--sand { background: var(--sand); }
@@ -174,9 +181,9 @@ html[lang="zh-CN"] .home-hero h1 { max-width: 13ch; }
 .solution-card { position: relative; display: flex; flex-direction: column; align-items: flex-start; transition: background-color 160ms, border-color 160ms; }
 .solution-card:focus-within, .solution-card:hover { border-color: var(--bronze); background: var(--paper); }
 .solution-card:focus-within { outline: 2px solid var(--bronze-text); outline-offset: 2px; }
-.solution-card__meta { display: flex; width: 100%; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .45rem .85rem; }
 .solution-status { color: var(--bronze-text); font-size: .875rem; line-height: 1.35; }
-.solution-card p { flex: 1; }
+.solution-card .solution-card__tagline { color: var(--bronze-text); font-weight: 690; }
+.solution-card__body { flex: 1; margin-top: .38rem; }
 .solution-link { text-decoration: none; }
 .solution-link::after { position: absolute; inset: 0; content: ""; }
 .solution-card .text-link { margin-top: 1.2rem; text-decoration: underline; }
@@ -333,12 +340,60 @@ html[lang="zh-CN"] .home-hero h1 { max-width: 13ch; }
   content: "";
 }
 .connected-solutions a { color: var(--bronze-text); text-underline-offset: .2em; }
-.engagement-industries { border-block-start: 1px solid var(--line); }
-.engagement-industries > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: .75rem; padding-block: .75rem; border-block-end: 1px solid var(--line); }
-.engagement-industries dt { font-weight: 650; }
-.engagement-industries dd { color: var(--charcoal); }
-.administration-benefits { padding: clamp(1rem, 3vw, 2rem); border: 1px solid var(--line); background: var(--paper); }
-.administration-benefits h3 { margin-block-end: .85rem; }
+.solution-capability__meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .45rem .85rem;
+}
+.solution-capability--example { border-color: var(--bronze); }
+.solution-capability--example .solution-status { font-weight: 680; }
+.solution-capabilities + .scope-note { max-width: 75ch; }
+.solution-flow { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
+.solution-flow .solution-flow__approval { background: var(--sand); border-color: var(--bronze); }
+.solution-example { max-width: 52rem; margin-block-start: 1.6rem; padding: clamp(1rem, 3vw, 2rem); background: var(--paper); border-inline-start: 2px solid var(--bronze); }
+.solution-example h3 { margin-block: .55rem .65rem; }
+.solution-related .button { justify-self: start; }
+.marketing-case { margin-block-start: 0; }
+.marketing-case h2 { margin-block: .55rem .85rem; font-size: clamp(2.05rem, 3.7vw, 3.35rem); }
+
+.about-story { background: var(--paper); }
+.about-story__layout,
+.about-founder__layout { display: grid; grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr); gap: clamp(2rem, 6vw, 6.25rem); }
+.about-story .eyebrow,
+.about-founder .eyebrow,
+.about-belief .eyebrow,
+.about-mission .eyebrow { margin-block-end: .75rem; }
+.about-story h1 { max-width: 14ch; font-size: clamp(3rem, 5.9vw, 6rem); text-wrap: balance; }
+.about-story__copy { color: var(--charcoal); max-width: 63ch; }
+.about-story__lead {
+  margin-block-end: 1.2rem;
+  padding-inline-start: 1.1rem;
+  border-inline-start: 2px solid var(--bronze);
+  color: var(--ink);
+  font-size: clamp(1.05rem, 1.7vw, 1.3rem);
+  line-height: 1.55;
+}
+.about-story__author { color: var(--bronze-text); font-weight: 680; }
+.about-founder__layout { align-items: center; }
+.about-founder__portrait { width: min(100%, 27rem); }
+.about-founder__portrait img { display: block; width: 100%; height: auto; border-radius: .45rem; }
+.about-founder__intro { color: var(--charcoal); max-width: 57ch; }
+.about-founder__intro h2 { color: var(--ink); }
+.about-founder__role { margin-block-start: .55rem; color: var(--bronze-text); font-weight: 680; }
+.about-founder .info-grid { margin-block-start: clamp(1.5rem, 5vw, 4rem); }
+.about-belief { background: var(--ink); color: var(--ivory); text-align: center; }
+.about-belief .eyebrow { color: var(--gold); }
+.about-belief h2 { max-width: 22ch; margin-inline: auto; font-size: clamp(2.8rem, 6.5vw, 6rem); text-wrap: balance; }
+.about-belief__body { max-width: 56ch; margin: 1rem auto 0; color: #eee7da; }
+.about-mission .button { margin-block-start: 1.35rem; }
+
+@media (max-width: 62rem) {
+  .solution-flow { grid-template-columns: 1fr; grid-auto-flow: row; }
+  .solution-flow li { justify-items: start; text-align: start; }
+  .solution-flow li:not(:last-child)::after { inset-inline: 50% auto; inset-block-end: -.66rem; transform: rotate(135deg); }
+}
 
 .process-list { position: relative; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); margin-top: 2.5rem; padding: 0; list-style: none; gap: 1rem; }
 .process-list::before { content: ""; position: absolute; left: .5rem; right: .5rem; top: 1.05rem; border-top: 1px solid var(--line); }
@@ -433,6 +488,8 @@ html[lang="zh-CN"] .home-hero h1 { max-width: 13ch; }
   .home-hero__art { left: 23%; }
   .home-hero::before { background: linear-gradient(90deg, #1c1d20 1%, #1c1d20eb 27%, #1c1d20a0 58%, #1c1d2020 100%); }
   .info-grid--4, .solution-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .solution-capabilities { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .about-story__layout, .about-founder__layout { grid-template-columns: 1fr; gap: 1.65rem; }
   .editorial, .contact-layout { gap: 1.3rem; }
   .closing-layout, .footer-layout { flex-wrap: wrap; align-items: flex-start; }
   .case-feature { grid-template-columns: 1fr; }

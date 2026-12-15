@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { casePath, navigation, onboardingCasePath, paths, solutionAt, solutionIds, type Path } from "@/content/site";
 import { getDictionary, htmlLang, type Dictionary, type Locale } from "@/i18n";
+import { AboutPage } from "./about-page";
 import { OnboardingCasePage } from "./onboarding-case";
-import { AboutPage, CaseDetail, CasesPage, ContactPage, HomePage, ProductPage, ServicesPage, SolutionsPage } from "./site-pages";
+import { CaseDetail, CasesPage, ContactPage, HomePage, ProductPage, ServicesPage, SolutionsPage } from "./site-pages";
 import { SiteFooter, SiteHeader } from "./site-ui";
 
 export type RouteProps = { params: Promise<{ segments?: string[] }> };

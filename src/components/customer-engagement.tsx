@@ -42,7 +42,7 @@ function ConnectedSolutions({ locale, t }: Localized) {
   );
 }
 
-export function CustomerEngagementSections({ locale, t }: Localized) {
+export function CustomerEngagementExample({ locale, t }: Localized) {
   const c = t.customerEngagement;
   const w = c.workflow;
   const approximate = (minutes: number) => c.timing.chartEstimate.replace("{time}", duration(locale, minutes, "minute"));
@@ -55,12 +55,6 @@ export function CustomerEngagementSections({ locale, t }: Localized) {
             <h3>{c.feature.business}</h3>
             <div><p>{c.feature.scenario}</p><p>{c.feature.response}</p></div>
           </div>
-        </div>
-      </section>
-      <section className="band band--compact">
-        <div className="wrap split">
-          <div><h2>{c.challenge.title}</h2><p>{c.challenge.body}</p></div>
-          <div><h2>{c.solution.title}</h2><p>{c.solution.body}</p></div>
         </div>
       </section>
       <section className="band band--compact engagement-workflow" aria-labelledby="customer-engagement-workflow-title">
@@ -101,14 +95,6 @@ export function CustomerEngagementSections({ locale, t }: Localized) {
         />
       )}
       <ConnectedSolutions locale={locale} t={t} />
-      <section className="band band--compact">
-        <div className="wrap editorial">
-          <SectionIntro title={c.industries.title} body={c.industries.body} />
-          <dl className="engagement-industries">
-            {c.industries.items.map(item => <div key={item.title}><dt>{item.title}</dt><dd>{item.body}</dd></div>)}
-          </dl>
-        </div>
-      </section>
     </>
   );
 }

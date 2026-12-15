@@ -36,6 +36,7 @@ export function solutionAt(path: Path) {
 }
 
 export const heroImage = "/images/brand/aspen-architecture.webp";
+export const founderPortrait = { src: "/images/team/chloe-coach.webp", width: 1122, height: 1402 } as const;
 
 export function enquiryHref(locale: "en" | "zh", solution?: SolutionId) {
   const path = locale === "en" ? navigation.contact : `/zh${navigation.contact}`;

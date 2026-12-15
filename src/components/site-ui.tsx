@@ -116,9 +116,11 @@ export function WorkflowFigure({ label, steps }: { label: string; steps: string[
   );
 }
 
-export function PageHero({ title, body, label, children }: { title: string; body: string; label?: string; children?: ReactNode }) {
+export function PageHero({ title, body, label, children, light = false }: {
+  title: string; body: string; label?: string; children?: ReactNode; light?: boolean;
+}) {
   return (
-    <header className="page-hero">
+    <header className={light ? "page-hero page-hero--light" : "page-hero"}>
       <div className="wrap">
         {label && <p className="eyebrow">{label}</p>}
         <h1>{title}</h1>
@@ -182,29 +184,20 @@ const solutionIcons = [
   "M12 7c-2-2-6-3-9-2v13c3-1 7 0 9 2 2-2 6-3 9-2V5c-3-1-7 0-9 2z M12 7v13",
 ] as const;
 
-export function SolutionCards({ locale, t, useCases }: Localized & {
-  useCases?: Dictionary["home"]["useCases"]["cards"];
-}) {
+export function SolutionCards({ locale, t }: Localized) {
   return (
     <div className="solution-grid">
-      {t.products.map((product, i) => {
-        const useCase = useCases?.[i];
-        return (
-          <article className="solution-card" key={solutionPaths[i]}>
-            <div className="solution-card__meta">
-              {useCase ? (
-                <svg className="solution-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.45" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d={solutionIcons[i]} />
-                </svg>
-              ) : <Mark index={i} />}
-              <span className="solution-status">{product.status}</span>
-            </div>
-            <h3><Link className="solution-link" href={localePath(locale, solutionPaths[i])}>{useCase?.title ?? product.title}</Link></h3>
-            <p>{useCase?.body ?? product.description}</p>
-            <span className="text-link" aria-hidden="true">{t.shared.learn}</span>
-          </article>
-        );
-      })}
+      {t.home.useCases.cards.map((card, i) => (
+        <article className="solution-card" key={solutionPaths[i]}>
+          <svg className="solution-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.45" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d={solutionIcons[i]} />
+          </svg>
+          <h3><Link className="solution-link" href={localePath(locale, solutionPaths[i])}>{card.title}</Link></h3>
+          <p className="solution-card__tagline">{card.tagline}</p>
+          <p className="solution-card__body">{card.body}</p>
+          <span className="text-link" aria-hidden="true">{t.shared.learn}</span>
+        </article>
+      ))}
     </div>
   );
 }

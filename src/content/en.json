@@ -14,7 +14,6 @@
     "languageLabel": "Language",
     "tagline": "Your External AI Team",
     "book": "View the Enquiry Form",
-    "explore": "Explore Our AI Solutions",
     "learn": "Learn More",
     "readCase": "View the Workflow",
     "caseProduct": "Explore AI Marketing Engine",
@@ -26,130 +25,56 @@
     }
   },
   "meta": {
-    "home": "Aspen Sync builds practical AI workflows for marketing, customer enquiries and everyday operations for Australian service businesses.",
+    "home": "Aspen Sync builds practical AI workflows for marketing, customer enquiries and everyday operations for Australian small and medium-sized businesses.",
     "services": "AI Services Built Around Your Business",
     "servicesBody": "Identify where AI can help, build the right workflows and support them as your business evolves.",
     "solutions": "AI Solutions for Your Business",
-    "solutionsBody": "Find ways to simplify your marketing, customer engagement and everyday operations.",
+    "solutionsBody": "Explore how AI can support everyday business operations, from marketing and customer engagement to service delivery and decision-making.",
     "cases": "AI in Action",
     "casesBody": "Explore illustrative examples of AI-assisted workflows."
   },
   "products": [
     {
       "title": "AI Marketing Engine",
-      "status": "Workflow concept",
-      "description": "Repurpose existing content and deliver brand-aligned assets across marketing channels.",
-      "does": "Turn webinars, livestreams and long-form content into short videos, title and caption options and ready-to-review assets.",
-      "for": "Businesses that regularly create webinars, livestreams or educational content.",
-      "includes": [
-        "Transcript and topic analysis",
-        "Short-form edits using branded video templates",
-        "Title and caption options for review",
-        "Publishing preparation and supported scheduling where agreed"
-      ],
-      "works": "Start with an agreed source recording and brand guide. Review suggested clips before production, then approve the edits and captions before they are queued for publishing.",
-      "applications": [
-        "Turn a webinar into a set of social videos",
-        "Repurpose an education session for multiple platforms"
-      ],
-      "scope": "An initial discussion would confirm the source recording, editorial requirements and approval process."
+      "description": "From content strategy and creative production to publishing and performance insights, build AI-powered marketing workflows that help your business market more consistently and efficiently.",
+      "does": "Support businesses across the marketing content lifecycle, including research, content planning, creative production, video editing, publishing preparation and performance analysis.",
+      "for": "Businesses that want to improve marketing efficiency, maintain consistent brand communication and increase content production without relying entirely on manual processes.",
+      "scope": "Choose the parts of your marketing workflow you want to improve. Deliverables, integrations and supported platforms are confirmed during scoping."
     },
     {
       "title": "AI Customer Engagement",
-      "status": "Proposed workflow",
-      "description": "Connect incoming customer requests with business knowledge, personalised service delivery and professional approval.",
-      "does": "Classify incoming enquiries, identify next steps and prepare replies for a team member to review.",
-      "for": "Service businesses that receive recurring customer enquiries and need a consistent follow-up process.",
-      "includes": [
-        "Enquiry classification and response drafts",
-        "Lead qualification criteria",
-        "Human approval and escalation",
-        "Supported booking or CRM connections, where validated"
-      ],
-      "works": "Route enquiries into an agreed inbox or queue. Your team reviews suggested replies and decides how and when to respond. Unusual or sensitive enquiries are escalated.",
-      "applications": [
-        "Triaging a shared enquiries inbox",
-        "Preparing tailored follow-ups after initial contact"
-      ],
-      "scope": "The proposed scope depends on your enquiry channels, review process and systems."
+      "description": "Connect customer enquiries, follow-ups and service requests so your team can respond promptly and stay informed at every stage.",
+      "does": "Organise customer requests, prepare context-aware replies and route the next action to the right team or system.",
+      "for": "Businesses managing enquiries or customer relationships across email, forms, chat or a CRM.",
+      "scope": "Confirm data access, CRM and calendar integrations, consent requirements and which communications need approval before sending."
     },
     {
       "title": "AI Business Administration",
-      "status": "Workflow concept",
-      "description": "Streamline everyday business operations with AI-powered workflows that organise documents, maintain customer records, coordinate tasks and keep your team informed.",
+      "description": "Streamline everyday business operations with AI-powered workflows that organise documents, maintain records, coordinate tasks and keep your team informed.",
       "does": "Connect everyday administrative activities into structured workflows, reducing the need to manually manage information across different systems.",
-      "for": "Service teams that rely on recurring administrative checklists and consistent record keeping.",
-      "includes": [
-        "Client administration and record management",
-        "Document organisation and classification",
-        "Task management and follow-up reminders",
-        "Workflow and delivery status tracking",
-        "Business operations summaries",
-        "Human approval and exception handling"
-      ],
-      "works": "Map the current procedure and agree on what the workflow can handle. Your team reviews exceptions and approves any sensitive changes.",
-      "applications": [
-        "Set up consistent client folders",
-        "Make recurring onboarding tasks easier to track"
-      ],
-      "scope": "The proposed scope depends on your task list, documents and access controls."
+      "for": "Small and medium-sized teams that manage recurring tasks, documents, meetings or internal approvals.",
+      "scope": "Confirm access controls, supported systems and approval rules before automating updates that affect records or people."
     },
     {
-      "title": "AI Professional Service Delivery",
-      "status": "Workflow concept",
-      "description": "Support expert work through structured drafting and human quality review.",
-      "does": "Use your methodology, approved source material and structured instructions to create review-ready documents.",
-      "for": "Professional and knowledge-based businesses whose deliverables require expert judgement.",
-      "includes": [
-        "Structured drafting instructions and templates",
-        "Source material and output checks",
-        "Independent quality review where validated",
-        "Expert review and release approval"
-      ],
-      "works": "Agree on the inputs, quality criteria and review process. Experts check the draft and decide whether it is ready to share.",
-      "applications": [
-        "Preparing a first draft of a repeatable client deliverable",
-        "Applying a consistent internal review checklist"
-      ],
-      "scope": "A pilot would confirm drafting inputs, quality criteria and the review process."
+      "title": "AI Service Delivery",
+      "description": "Turn customer needs into clear plans, reviewable deliverables and consistent follow-up across service teams.",
+      "does": "Structure work from intake to delivery. Prepare drafts from approved inputs, flag quality issues and keep people in control of sign-off and customer support.",
+      "for": "Businesses that deliver projects, documents or ongoing services and want a reliable process as demand grows.",
+      "scope": "Agree on approved sources, deliverable templates and review responsibilities. The professional or service team approves customer-facing work."
     },
     {
       "title": "AI Business Intelligence",
-      "status": "Workflow concept",
-      "description": "Bring your business data together for structured reporting and performance reviews.",
-      "does": "Explore ways to turn agreed data sources into recurring reports, management summaries and useful performance views.",
-      "for": "Business owners who need a repeatable way to review sales, marketing or operational information.",
-      "includes": [
-        "Reporting needs and key metric definitions",
-        "Data source and accuracy validation",
-        "Dashboard and recurring report design",
-        "Review and interpretation by your team"
-      ],
-      "works": "Assess available data before proposing a pilot. We check sources, definitions and outputs with your team before relying on any report.",
-      "applications": [
-        "Review recurring management metrics",
-        "Prepare sales or marketing summaries"
-      ],
-      "scope": "A pilot would depend on data access, clear definitions and validation."
+      "description": "Bring business data together and turn it into clear reports, trends and options for your team to evaluate.",
+      "does": "Combine agreed data sources, analyse patterns and prepare reports that show what changed and what might need attention.",
+      "for": "Businesses that use spreadsheets, sales tools or reporting platforms and want a clearer, repeatable view of performance.",
+      "scope": "Confirm source data quality, reporting metrics and permitted integrations before using AI outputs to support decisions."
     },
     {
       "title": "AI Knowledge Management",
-      "status": "Workflow concept",
-      "description": "Make operating procedures, reference materials and internal expertise easier to find and share.",
-      "does": "Organise internal knowledge and explore a searchable reference system for everyday questions and staff onboarding.",
-      "for": "Teams with scattered documents, repeat questions or expertise held by a few people.",
-      "includes": [
-        "Inventory and classification of internal resources",
-        "Document search and staff onboarding resources",
-        "Internal assistant scope where validated",
-        "Access controls and content ownership"
-      ],
-      "works": "Review what your team can access today and identify which resources are suitable. Agree on permissions, then test how users retrieve and verify information.",
-      "applications": [
-        "Make SOPs easier for a new team member to find",
-        "Centralise answers to recurring internal questions"
-      ],
-      "scope": "A pilot would confirm which resources can be included and how access is controlled."
+      "description": "Help staff find, use and maintain company knowledge across documents, procedures and approved systems.",
+      "does": "Connect approved knowledge sources so teams can search them, ask questions and prepare consistent answers or training materials.",
+      "for": "Businesses with information spread across drives, documents and internal systems, especially as teams and products grow.",
+      "scope": "Agree on source ownership, permissions and update routines. The assistant’s access is limited to approved sources."
     }
   ],
   "services": [
@@ -264,9 +189,6 @@
   "productLabels": {
     "does": "What It Does",
     "audience": "Who It Is For",
-    "includes": "What’s Included",
-    "works": "How It Works",
-    "applications": "Real Business Applications",
     "timeline": "Implementation Timeline",
     "timelineBody": "Pilot milestones and rollout timing depend on your systems, scope and review requirements. We agree on a timeline in the proposal.",
     "faq": "Frequently Asked Questions",
@@ -295,31 +217,37 @@
     },
     "useCases": {
       "title": "What Could AI Take Off Your Plate?",
-      "body": "Explore how AI could support the work your business does every day.",
+      "body": "Explore how AI can support everyday business operations, from marketing and customer engagement to service delivery and decision-making.",
       "cards": [
         {
           "title": "Marketing",
-          "body": "Create and repurpose content consistently across channels."
+          "tagline": "Create more. Reach further.",
+          "body": "Content creation, campaign planning, image and video production, and marketing automation."
         },
         {
           "title": "Customer Engagement",
-          "body": "Manage enquiries, prepare replies and follow up with leads."
+          "tagline": "Respond faster. Connect better.",
+          "body": "Customer enquiries, personalised responses, lead qualification and follow-ups."
         },
         {
           "title": "Business Administration",
-          "body": "Simplify onboarding, paperwork and repetitive tasks."
+          "tagline": "Less admin. More productivity.",
+          "body": "Document management, routine tasks, scheduling and internal workflow automation."
         },
         {
           "title": "Service Delivery",
-          "body": "Support document production and professional quality review."
+          "tagline": "Deliver consistently. Scale confidently.",
+          "body": "Personalised deliverables, document generation, quality checks and service workflows."
         },
         {
           "title": "Business Intelligence",
-          "body": "Bring reporting and business insights together."
+          "tagline": "Turn data into better decisions.",
+          "body": "Performance reporting, data analysis, trend identification and actionable insights."
         },
         {
           "title": "Knowledge Management",
-          "body": "Keep company knowledge organised and accessible."
+          "tagline": "Your business knowledge, within reach.",
+          "body": "Internal knowledge search, SOPs, team resources and AI-powered business assistants."
         }
       ]
     },
@@ -384,7 +312,7 @@
     },
     "audience": {
       "title": "Who We Help",
-      "body": "Designed for service-based businesses that want to grow without unnecessary operational complexity.",
+      "body": "Designed for small and medium-sized businesses that want to grow without unnecessary operational complexity.",
       "segments": [
         "Professional Services",
         "Education & Training",
@@ -404,51 +332,59 @@
     }
   },
   "about": {
-    "title": "Practical AI, Built Around Your Business",
-    "description": "We bring together business experience, automation expertise and hands-on implementation to help teams find better ways of working.",
-    "storyTitle": "From Business Needs to AI Workflows",
-    "story": [
-      "Aspen Sync’s approach starts with the recurring work that service businesses need to deliver, such as preparing content, answering enquiries and handling administration.",
-      "We design workflows around existing processes, with quality checks and human approval at the steps that matter."
-    ],
-    "expertiseTitle": "Where Business Meets Technology",
-    "expertise": [
-      {
-        "title": "Enterprise Automation Experience",
-        "body": "Marketing automation, business process design, workflow optimisation and cross-functional delivery."
-      },
-      {
-        "title": "Hands-on Business Ownership",
-        "body": "Practical experience in everyday operations, customer engagement and service delivery."
-      },
-      {
-        "title": "AI Workflow Design & Implementation",
-        "body": "Designing, testing and refining AI-assisted workflows with human oversight and quality checks."
-      }
-    ],
-    "principlesTitle": "Our Principles",
-    "principles": [
-      {
-        "title": "Business First",
-        "body": "Start with business needs and meaningful outcomes."
-      },
-      {
-        "title": "Practical Implementation",
-        "body": "Fit solutions into the way your team works."
-      },
-      {
-        "title": "Human Oversight",
-        "body": "Maintain quality checks and clear accountability."
-      },
-      {
-        "title": "Continuous Improvement",
-        "body": "Test, learn and adjust as needs evolve."
-      }
-    ],
-    "visionTitle": "Making AI More Accessible to Businesses",
-    "vision": "Our vision is to give businesses practical access to AI through an external implementation partner, without having to build an entire in-house AI team.",
-    "ctaTitle": "Let’s Explore What AI Can Do for Your Business",
-    "ctaBody": "Whether you are exploring AI or improving an existing workflow, we can help identify opportunities and plan the next steps."
+    "title": "About Us",
+    "description": "Meet Chloe Hong and discover how the day-to-day challenges of running a business led her to found Aspen Sync.",
+    "story": {
+      "label": "Our Story",
+      "title": "Built from real business challenges.",
+      "paragraphs": [
+        "Aspen Sync began with a question I kept asking myself as a business owner. How could my business keep growing without constantly adding people and work?",
+        "As my business grew, marketing, customer communication, administration and repetitive service tasks took more of my time. That left less room to think strategically, create and have meaningful conversations with customers.",
+        "I began rethinking how my business operated. I brought AI into everyday workflows and gradually developed, tested and refined approaches across different parts of the business.",
+        "That experience showed me the bigger opportunity in AI. It could help me redesign how the whole business worked.",
+        "That is why I founded Aspen Sync."
+      ]
+    },
+    "founder": {
+      "label": "Meet Our Founder",
+      "name": "Chloe Hong",
+      "role": "Founder, Aspen Sync",
+      "portraitAlt": "Chloe Hong, founder of Aspen Sync",
+      "paragraphs": [
+        "Chloe brings together enterprise marketing automation experience, hands-on business ownership and practical AI workflow design.",
+        "Having experienced both large-scale corporate operations and the everyday realities of running a business, she understands how important it is to connect technology with what a team actually needs.",
+        "Her focus is helping businesses adopt AI in a practical, measurable and sustainable way."
+      ],
+      "experience": [
+        {
+          "title": "Enterprise Automation",
+          "body": "Experience designing marketing automation and working across teams on business processes."
+        },
+        {
+          "title": "Business Ownership",
+          "body": "First-hand experience balancing marketing, customer communication and service delivery while running a business."
+        },
+        {
+          "title": "Applied AI",
+          "body": "Designing, testing and refining AI-assisted workflows around everyday business needs."
+        }
+      ]
+    },
+    "belief": {
+      "label": "What We Believe",
+      "title": "Grow your business, not your workload.",
+      "body": "We believe AI should give business owners and their teams more time to think, create, connect with customers and grow their businesses."
+    },
+    "mission": {
+      "label": "Our Mission",
+      "title": "Making AI accessible to businesses of all sizes.",
+      "paragraphs": [
+        "Building an in-house AI team takes resources. Keeping up with new technology takes time that many business owners already spend running their business.",
+        "Aspen Sync aims to be a practical, long-term AI implementation partner. We help businesses find opportunities, design solutions, implement automation and keep improving how their workflows operate.",
+        "Let your team focus on what it does best and use AI for the work it is suited to."
+      ],
+      "cta": "Let’s Talk About Your Business"
+    }
   },
   "serviceResponsible": {
     "title": "Designed for Responsible AI Implementation",
@@ -557,14 +493,6 @@
       "scenario": "A customer emails Aspen Careers asking for interview preparation support and attaches their résumé and the job description.",
       "response": "The proposed workflow would identify the request, analyse the attachments, trigger production of an Interview Toolbox and prepare it for professional approval and delivery."
     },
-    "challenge": {
-      "title": "The Challenge",
-      "body": "Professional service teams often review emails, analyse documents, prepare personalised deliverables, check quality and coordinate follow-up for each request. The workload grows as more customers need support."
-    },
-    "solution": {
-      "title": "The Proposed Solution",
-      "body": "Connect incoming enquiries to service delivery. The workflow would identify the customer and their requirements, retrieve relevant business knowledge and trigger the appropriate service workflow. A professional would still review and approve each deliverable before release."
-    },
     "workflow": {
       "title": "From Manual Service Delivery to an AI Workflow",
       "before": "Before: Manual Service Delivery",
@@ -651,46 +579,554 @@
       "request": "Customer Request",
       "quality": "AI Quality Assurance & Human Approval",
       "delivery": "Customer Delivery"
-    },
-    "industries": {
-      "title": "Potential Applications Across Industries",
-      "body": "The same approach could support other professional services.",
-      "items": [
-        {
-          "title": "Career Coaching",
-          "body": "Interview preparation documents"
-        },
-        {
-          "title": "Marketing Agencies",
-          "body": "Campaign proposals"
-        },
-        {
-          "title": "Consulting Firms",
-          "body": "Initial assessment reports"
-        },
-        {
-          "title": "Education & Training",
-          "body": "Personalised learning plans"
-        },
-        {
-          "title": "Accounting Firms",
-          "body": "Document checklists and review summaries"
-        }
-      ]
     }
   },
   "businessAdministration": {
-    "headline": "Less Administration. More Time for Your Business.",
     "featureLabel": "Featured Use Case",
     "featureTitle": "From Scattered Business Tasks to a Centralised Operations Hub",
     "featureBody": "Explore how AI-assisted workflows could transform incoming emails, document updates and business activities into organised records, tracked tasks and actionable daily updates.",
-    "benefitsTitle": "Business Benefits",
-    "benefits": [
-      "Reduce repetitive administrative work.",
-      "Improve consistency across business records.",
-      "Maintain visibility of outstanding tasks.",
-      "Give business owners more time to focus on growth and customer service."
-    ],
     "cta": "Discover What You Can Automate"
+  },
+  "marketingEngine": {
+    "videoStatus": "Existing short-video workflow example",
+    "videoScope": "The Aspen Careers example covers repurposing a livestream into short videos. Other editing formats and integrations are scoped separately.",
+    "workflowBody": "Your team reviews content before it moves to publishing preparation. Performance insights inform the next round of planning.",
+    "case": {
+      "label": "Featured Case Study",
+      "business": "Aspen Careers",
+      "title": "From One Livestream to Short Videos",
+      "reviewTitle": "From One Livestream to Around {clips} Short Videos",
+      "body": "One example of the wider AI Marketing Engine. The Aspen Careers workflow starts with a source recording, then moves through clip selection, branded edits, captions and human review.",
+      "reviewNote": "The clip count is founder-reported and pending approval for publication.",
+      "cta": "Read the Case Study"
+    }
+  },
+  "solutionDetailLabels": {
+    "challenge": "Common Business Challenges",
+    "capabilities": "Key Capabilities",
+    "capabilityIntro": "Potential capabilities are scoped to your business, systems and approval requirements.",
+    "workflow": "How the AI Workflow Operates",
+    "industries": "Practical Uses Across Industries",
+    "benefits": "Expected Business Benefits",
+    "related": "Related Case Study",
+    "relatedLink": "Read the Case Study",
+    "industryIntro": "Explore ways the workflow could support different businesses."
+  },
+  "solutionDetails": {
+    "ai-marketing-engine": {
+      "challenges": [
+        "Campaigns stall when research, planning and production are handled in separate tools.",
+        "Teams struggle to publish consistently, repurpose existing assets and learn from performance."
+      ],
+      "benefits": [
+        "Publish more consistently across channels.",
+        "Reuse approved ideas and assets across formats.",
+        "Use engagement and performance data to plan the next campaign."
+      ],
+      "uses": [
+        {
+          "title": "Retail",
+          "body": "Adapt a product launch into branded web, email and social content."
+        },
+        {
+          "title": "B2B services",
+          "body": "Plan a campaign, then draft a newsletter and follow-up emails."
+        },
+        {
+          "title": "Community organisations",
+          "body": "Turn an event recording into short social clips for review."
+        }
+      ],
+      "headline": "Create More. Reach Further. Work Smarter.",
+      "capabilities": [
+        {
+          "title": "Content Strategy & Planning",
+          "items": [
+            "Market and audience research",
+            "Competitor analysis",
+            "Content topic generation",
+            "Campaign ideas",
+            "Content calendars",
+            "Editorial planning"
+          ]
+        },
+        {
+          "title": "Content Creation",
+          "items": [
+            "Social media content",
+            "Blog articles",
+            "Email marketing content",
+            "Newsletters",
+            "Advertising copy",
+            "Podcast scripts"
+          ]
+        },
+        {
+          "title": "Visual Content Production",
+          "items": [
+            "Marketing image generation",
+            "Social media graphics",
+            "Brand-aligned campaign visuals",
+            "Video covers and thumbnails",
+            "Promotional materials"
+          ]
+        },
+        {
+          "title": "Video Production & Editing",
+          "items": [
+            "Video scripts",
+            "AI-assisted content selection",
+            "Long-form and short-form video editing",
+            "Subtitles and captions",
+            "Branded video templates",
+            "Content repurposing"
+          ]
+        },
+        {
+          "title": "Content Distribution",
+          "items": [
+            "Multi-channel content adaptation",
+            "Publishing preparation",
+            "Content approval workflows",
+            "Supported scheduling integrations",
+            "Campaign and email automation"
+          ]
+        },
+        {
+          "title": "Marketing Insights & Optimisation",
+          "items": [
+            "Marketing performance summaries",
+            "Content performance analysis",
+            "Audience engagement insights",
+            "Future content recommendations"
+          ]
+        }
+      ],
+      "workflow": {
+        "beforeReview": [
+          "Business Goals and Brand Guidelines",
+          "Research and Strategy",
+          "Content Planning",
+          "Content Production"
+        ],
+        "review": "Human Review and Approval",
+        "afterReview": [
+          "Publishing Preparation and Distribution",
+          "Performance Analysis",
+          "Continuous Improvement"
+        ]
+      }
+    },
+    "ai-customer-engagement": {
+      "challenges": [
+        "Enquiries arrive through several channels and can sit unanswered.",
+        "Teams repeat customer questions, lose track of follow-ups or update the same records in several places."
+      ],
+      "benefits": [
+        "Reduce time spent sorting and drafting routine replies.",
+        "Keep follow-ups and handovers visible.",
+        "Give customers more consistent information."
+      ],
+      "uses": [
+        {
+          "title": "Retail",
+          "body": "Sort delivery questions and prepare order updates for approval."
+        },
+        {
+          "title": "Property services",
+          "body": "Qualify inspection enquiries and propose appointment times."
+        },
+        {
+          "title": "Education & training",
+          "body": "Reply to course enquiries and prepare enrolment follow-ups."
+        }
+      ],
+      "headline": "Respond Faster. Connect Better.",
+      "capabilities": [
+        {
+          "title": "Enquiry classification",
+          "items": [
+            "Group requests by topic, urgency and next action."
+          ]
+        },
+        {
+          "title": "Personalised responses",
+          "items": [
+            "Draft replies with approved customer context, policies and service information."
+          ]
+        },
+        {
+          "title": "Lead qualification",
+          "items": [
+            "Record needs and route suitable leads for follow-up."
+          ]
+        },
+        {
+          "title": "Follow-ups and scheduling",
+          "items": [
+            "Prepare reminders and offer available appointments through supported calendars."
+          ]
+        },
+        {
+          "title": "Customer lifecycle communications",
+          "items": [
+            "Prepare messages for onboarding, service updates, renewals and feedback."
+          ]
+        },
+        {
+          "title": "Customer feedback analysis",
+          "items": [
+            "Summarise feedback themes and flag issues for review."
+          ]
+        },
+        {
+          "title": "CRM and record updates",
+          "items": [
+            "Sync agreed details to supported CRM systems and surface exceptions."
+          ]
+        }
+      ],
+      "workflow": {
+        "beforeReview": [
+          "Receive the Enquiry",
+          "Identify the Customer and Request",
+          "Prepare the Response or Next Action"
+        ],
+        "review": "Review Sensitive or Unclear Cases",
+        "afterReview": [
+          "Respond, Route or Schedule",
+          "Update the Record and Follow Up"
+        ]
+      }
+    },
+    "ai-business-administration": {
+      "challenges": [
+        "Records, documents and action items are spread across inboxes, shared drives and calendars.",
+        "Routine updates and approval reminders depend on someone remembering to do them."
+      ],
+      "benefits": [
+        "Reduce repetitive administrative work.",
+        "Improve consistency across business records.",
+        "Maintain visibility of outstanding tasks.",
+        "Give owners more time to focus on growth and customer service."
+      ],
+      "uses": [
+        {
+          "title": "Trades & field services",
+          "body": "Turn job emails and document updates into records, tracked tasks and daily updates."
+        },
+        {
+          "title": "Wholesale",
+          "body": "Prepare supplier approval requests and follow up on missing documents."
+        },
+        {
+          "title": "Community organisations",
+          "body": "Capture meeting actions and follow up with the relevant volunteers or staff."
+        }
+      ],
+      "headline": "Less Administration. More Time for Your Business.",
+      "capabilities": [
+        {
+          "title": "Document creation and management",
+          "items": [
+            "Create documents from approved templates, classify files and keep them organised."
+          ]
+        },
+        {
+          "title": "Client and employee onboarding",
+          "items": [
+            "Prepare checklists, create folders and track required steps."
+          ]
+        },
+        {
+          "title": "Calendars, meetings and tasks",
+          "items": [
+            "Coordinate scheduling, assign tasks and remind owners of due dates."
+          ]
+        },
+        {
+          "title": "Data entry and record updates",
+          "items": [
+            "Capture agreed details and update records in supported systems."
+          ]
+        },
+        {
+          "title": "Meeting summaries and action items",
+          "items": [
+            "Prepare notes, decisions and follow-up items for review."
+          ]
+        },
+        {
+          "title": "Internal approvals",
+          "items": [
+            "Route approvals and record decisions or exceptions."
+          ]
+        },
+        {
+          "title": "Routine process automation",
+          "items": [
+            "Track progress and prepare daily updates or operations summaries."
+          ]
+        }
+      ],
+      "workflow": {
+        "beforeReview": [
+          "Capture the Request or Update",
+          "File the Document or Record",
+          "Create and Assign the Task"
+        ],
+        "review": "Review Approvals and Exceptions",
+        "afterReview": [
+          "Update the System",
+          "Send Reminders and Summaries"
+        ]
+      }
+    },
+    "ai-professional-service-delivery": {
+      "challenges": [
+        "Service requests arrive with different levels of detail, making it hard to start consistently.",
+        "Teams spend time rebuilding documents and following up on reviews, milestones and handovers."
+      ],
+      "benefits": [
+        "Make each delivery easier to start and track.",
+        "Give customers more consistent documents and updates.",
+        "Keep quality checks and approvals visible as work increases."
+      ],
+      "uses": [
+        {
+          "title": "Agencies",
+          "body": "Convert a client brief into a campaign proposal and delivery checklist."
+        },
+        {
+          "title": "Installation services",
+          "body": "Prepare a site visit report and handover documentation."
+        },
+        {
+          "title": "Training providers",
+          "body": "Draft a personalised learning plan and progress summary."
+        }
+      ],
+      "headline": "Deliver Consistently. Scale Confidently.",
+      "capabilities": [
+        {
+          "title": "Customer needs assessment",
+          "items": [
+            "Extract requirements and flag information that needs clarification."
+          ]
+        },
+        {
+          "title": "Personalised service planning",
+          "items": [
+            "Draft a plan using the customer’s goals, scope and agreed inputs."
+          ]
+        },
+        {
+          "title": "Proposals, reports and documents",
+          "items": [
+            "Generate first drafts using approved templates and evidence."
+          ]
+        },
+        {
+          "title": "Standard delivery workflows",
+          "items": [
+            "Assign steps, handovers and checkpoints for recurring services."
+          ]
+        },
+        {
+          "title": "Quality assurance and human review",
+          "items": [
+            "Check completeness and route material to the right reviewer."
+          ]
+        },
+        {
+          "title": "Project and service tracking",
+          "items": [
+            "Track progress, milestones and exceptions that need attention."
+          ]
+        },
+        {
+          "title": "Feedback and ongoing support",
+          "items": [
+            "Prepare feedback and next actions for the service team to review."
+          ]
+        }
+      ],
+      "workflow": {
+        "beforeReview": [
+          "Capture Customer Needs",
+          "Plan the Service",
+          "Prepare Deliverables"
+        ],
+        "review": "Professional Quality Review and Approval",
+        "afterReview": [
+          "Deliver and Record Progress",
+          "Follow Up and Improve"
+        ]
+      }
+    },
+    "ai-business-intelligence": {
+      "challenges": [
+        "Sales, operations and marketing data are usually reported in separate systems.",
+        "Manual reporting takes time and makes it easy to miss trends or inconsistencies."
+      ],
+      "benefits": [
+        "Spend less time assembling routine reports.",
+        "Spot performance changes sooner.",
+        "Make decisions with clearer evidence and assumptions."
+      ],
+      "uses": [
+        {
+          "title": "Retail",
+          "body": "Compare sales and margins across product lines and stores."
+        },
+        {
+          "title": "Logistics",
+          "body": "Track delivery turnaround and exceptions by location."
+        },
+        {
+          "title": "Subscription businesses",
+          "body": "Review retention and engagement by customer group."
+        }
+      ],
+      "headline": "Turn Data Into Better Decisions.",
+      "capabilities": [
+        {
+          "title": "Sales and revenue analysis",
+          "items": [
+            "Compare revenue, sales patterns and changes against agreed targets."
+          ]
+        },
+        {
+          "title": "Marketing performance",
+          "items": [
+            "Review campaign results and channel performance using agreed measures."
+          ]
+        },
+        {
+          "title": "Customer behaviour and trends",
+          "items": [
+            "Identify changes in buying habits, retention or engagement."
+          ]
+        },
+        {
+          "title": "Operational performance reporting",
+          "items": [
+            "Track service volumes, turnaround times and exceptions."
+          ]
+        },
+        {
+          "title": "Automated management reports",
+          "items": [
+            "Prepare regular reports from connected, approved data sources."
+          ]
+        },
+        {
+          "title": "Market and competitive intelligence",
+          "items": [
+            "Summarise relevant developments using agreed sources."
+          ]
+        },
+        {
+          "title": "Opportunity identification and decision support",
+          "items": [
+            "Highlight opportunities and questions for the team to investigate."
+          ]
+        }
+      ],
+      "workflow": {
+        "beforeReview": [
+          "Agree on Business Questions",
+          "Connect and Check Data",
+          "Analyse Trends and Exceptions"
+        ],
+        "review": "Validate Findings With the Team",
+        "afterReview": [
+          "Share Reports and Options",
+          "Track Decisions and Results"
+        ]
+      }
+    },
+    "ai-knowledge-management": {
+      "challenges": [
+        "Staff spend time looking through shared drives or asking colleagues for answers.",
+        "Outdated instructions and product information can create inconsistent answers and training."
+      ],
+      "benefits": [
+        "Reduce time spent searching for internal information.",
+        "Make training and handovers more consistent.",
+        "Give teams a clear path to update outdated guidance."
+      ],
+      "uses": [
+        {
+          "title": "Manufacturing",
+          "body": "Find work instructions and the current version of a procedure."
+        },
+        {
+          "title": "Franchise businesses",
+          "body": "Help staff locate approved product and service information."
+        },
+        {
+          "title": "Growing teams",
+          "body": "Prepare consistent onboarding guides from internal policies."
+        }
+      ],
+      "headline": "Your Business Knowledge, Within Reach.",
+      "capabilities": [
+        {
+          "title": "Business-specific AI assistants",
+          "items": [
+            "Configure assistants around approved business context and common tasks."
+          ]
+        },
+        {
+          "title": "Internal document search and Q&A",
+          "items": [
+            "Find information and answer questions with links to the source material."
+          ]
+        },
+        {
+          "title": "SOPs and process knowledge",
+          "items": [
+            "Organise procedures so staff can find the version they should use."
+          ]
+        },
+        {
+          "title": "Product and service knowledge bases",
+          "items": [
+            "Keep agreed specifications, policies and service details accessible."
+          ]
+        },
+        {
+          "title": "Employee onboarding and training",
+          "items": [
+            "Prepare guides and learning resources from approved materials."
+          ]
+        },
+        {
+          "title": "Knowledge-based content generation",
+          "items": [
+            "Draft internal documents and answers using approved references."
+          ]
+        },
+        {
+          "title": "Cross-system information retrieval",
+          "items": [
+            "Connect supported systems with permissions that match each team’s access."
+          ]
+        }
+      ],
+      "workflow": {
+        "beforeReview": [
+          "Identify Knowledge Sources",
+          "Agree Access and Ownership",
+          "Organise and Connect Content"
+        ],
+        "review": "Review Answers and Flag Gaps",
+        "afterReview": [
+          "Share Answers With Source Links",
+          "Update and Improve the Knowledge Base"
+        ]
+      }
+    }
   }
 }

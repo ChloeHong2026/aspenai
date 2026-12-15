@@ -62,6 +62,7 @@ if (en && zh) {
   checkImages(zh, "zh.json");
 }
 checkImages("/images/brand/aspen-architecture.webp", "Hero image");
+checkImages("/images/team/chloe-coach.webp", "Founder portrait");
 
 if (errors.length) {
   console.error(errors.join("\n"));
