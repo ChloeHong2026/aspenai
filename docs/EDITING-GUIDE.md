@@ -1,4 +1,4 @@
-# Update the Aspen AI website
+# Update the Aspen Sync website
 
 Edit the English and Simplified Chinese text in `src/content/en.json` and `src/content/zh.json`. Keep the keys and list order aligned. Run `npm run verify` before opening a pull request.
 

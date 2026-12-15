@@ -4,8 +4,10 @@ import { casePath, enquiryHref, heroImage, navigation, solutionIds, solutionPath
 import { localePath } from "@/i18n";
 import { asset } from "@/lib/asset";
 import EnquiryForm from "./enquiry-form";
+import { CustomerEngagementSections } from "./customer-engagement";
+import { OnboardingFeature } from "./onboarding-case";
 import {
-  BookLink, Closing, InfoGrid, PageHero, SectionIntro, SolutionCards, type Localized,
+  BookLink, Closing, InfoGrid, PageHero, SectionIntro, SolutionCards, WorkflowFigure, type Localized,
 } from "./site-ui";
 
 export function HomePage({ locale, t }: Localized) {
@@ -23,43 +25,25 @@ export function HomePage({ locale, t }: Localized) {
             <p className="hero-copy">{h.hero.body}</p>
             <div className="actions">
               <BookLink locale={locale} t={t} />
-              <Link className="button button--outline" href={localePath(locale, navigation.solutions)}>{t.shared.explore}</Link>
+              <a className="button button--outline" href="#ai-solutions">{h.hero.secondary}</a>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="positioning">
-        <div className="wrap editorial">
-          <h2>{h.position.title}</h2>
-          <p>{h.position.body}</p>
-        </div>
-      </section>
-
-      <section className="band">
+      <section id="ai-solutions" className="band band--sand">
         <div className="wrap">
-          <SectionIntro title={h.pains.title} body={h.pains.body} />
-          <InfoGrid items={h.painCards} columns={4} />
-          <p className="section-outro">{h.pains.closing}</p>
+          <SectionIntro title={h.useCases.title} body={h.useCases.body} />
+          <SolutionCards locale={locale} t={t} useCases={h.useCases.cards} />
         </div>
       </section>
 
-      <section className="band band--sand">
-        <div className="wrap">
-          <div className="section-top">
-            <SectionIntro title={t.meta.solutions} body={t.meta.solutionsBody} />
-            <Link className="text-link" href={localePath(locale, navigation.solutions)}>{t.shared.allSolutions}</Link>
-          </div>
-          <SolutionCards locale={locale} t={t} />
-        </div>
-      </section>
-
-      <FeaturedCase locale={locale} t={t} />
+      <OnboardingFeature locale={locale} t={t} />
 
       <section className="band band--sand">
         <div className="wrap">
           <SectionIntro title={h.why.title} body={h.why.body} />
-          <InfoGrid items={h.values} />
+          <InfoGrid items={h.why.values} />
         </div>
       </section>
 
@@ -67,7 +51,7 @@ export function HomePage({ locale, t }: Localized) {
         <div className="wrap">
           <SectionIntro title={h.process.title} body={h.process.body} />
           <ol className="process-list">
-            {h.steps.map((step, i) => (
+            {h.process.steps.map((step, i) => (
               <li key={step.title}>
                 <span className="process-step" aria-hidden="true">{i + 1}</span>
                 <h3>{step.title}</h3>
@@ -81,28 +65,23 @@ export function HomePage({ locale, t }: Localized) {
       <section className="band band--sand band--compact">
         <div className="wrap editorial">
           <SectionIntro title={h.audience.title} body={h.audience.body} />
-          <ul className="audience-list">{h.segments.map(name => <li key={name}>{name}</li>)}</ul>
+          <ul className="audience-list audience-list--segments">
+            {h.audience.segments.map(name => <li key={name}>{name}</li>)}
+          </ul>
         </div>
       </section>
 
       <section className="band band--compact">
-        <div className="wrap editorial editorial--rule">
-          <h2>{h.responsible.title}</h2>
-          <p>{h.responsible.body}</p>
-        </div>
-      </section>
-
-      <section className="band band--sand band--compact">
         <div className="wrap editorial">
           <h2>{h.about.title}</h2>
           <div>
             <p>{h.about.body}</p>
-            <Link className="text-link" href={localePath(locale, navigation.about)}>{t.shared.about}</Link>
+            <Link className="text-link" href={localePath(locale, navigation.about)}>{h.about.cta}</Link>
           </div>
         </div>
       </section>
 
-      <Closing locale={locale} t={t} />
+      <Closing locale={locale} t={t} title={h.final.title} body={h.final.body} note={h.final.note} />
     </>
   );
 }
@@ -126,7 +105,7 @@ export function ServicesPage({ locale, t }: Localized) {
       </section>
       <section className="band band--sand band--compact">
         <div className="wrap editorial">
-          <h2>{t.home.responsible.title}</h2><p>{t.home.responsible.body}</p>
+          <h2>{t.serviceResponsible.title}</h2><p>{t.serviceResponsible.body}</p>
         </div>
       </section>
       <Closing locale={locale} t={t} />
@@ -143,18 +122,6 @@ export function SolutionsPage({ locale, t }: Localized) {
       </section>
       <Closing locale={locale} t={t} />
     </>
-  );
-}
-
-function WorkflowFigure({ t }: Pick<Localized, "t">) {
-  const c = t.caseStudy;
-  return (
-    <figure className="workflow">
-      <figcaption>{c.afterLabel}</figcaption>
-      <ol>
-        {c.after.map((step, i) => <li key={step}><span aria-hidden="true">{i + 1}</span>{step}</li>)}
-      </ol>
-    </figure>
   );
 }
 
@@ -186,7 +153,7 @@ function FeaturedCase({ locale, t }: Localized) {
               <Link className="text-link" href={localePath(locale, solutionPaths[0])}>{t.shared.caseProduct}</Link>
             </div>
           </div>
-          <WorkflowFigure t={t} />
+          <WorkflowFigure label={c.afterLabel} steps={c.after} />
         </article>
       </div>
     </section>
@@ -197,6 +164,7 @@ export function CasesPage({ locale, t }: Localized) {
   return (
     <>
       <PageHero title={t.meta.cases} body={t.meta.casesBody} label={t.shared.nav.cases} />
+      <OnboardingFeature locale={locale} t={t} />
       <FeaturedCase locale={locale} t={t} />
       <Closing locale={locale} t={t} />
     </>
@@ -219,7 +187,7 @@ export function CaseDetail({ locale, t }: Localized) {
       <section className="band band--sand">
         <div className="wrap split">
           <div className="plain-workflow"><h2>{c.beforeLabel}</h2><ol>{c.before.map(step => <li key={step}>{step}</li>)}</ol></div>
-          <WorkflowFigure t={t} />
+          <WorkflowFigure label={c.afterLabel} steps={c.after} />
         </div>
       </section>
       <section className="band">
@@ -264,30 +232,49 @@ function Pricing({ locale, t, id }: Localized & { id: SolutionId }) {
 export function ProductPage({ locale, t, id }: Localized & { id: SolutionId }) {
   const product = t.products[solutionIds.indexOf(id)];
   const label = t.productLabels;
+  const administration = id === "ai-business-administration" ? t.businessAdministration : undefined;
   return (
     <>
-      <PageHero title={product.title} body={product.description} label={product.status}>
-        <Link className="button button--gold" href={enquiryHref(locale, id)}>{label.cta}</Link>
+      <PageHero title={administration?.headline ?? product.title} body={product.description} label={administration ? product.title : product.status}>
+        <Link className="button button--gold" href={enquiryHref(locale, id)}>{administration?.cta ?? label.cta}</Link>
         <Link className="button button--outline" href={localePath(locale, navigation.solutions)}>{label.back}</Link>
       </PageHero>
-      <section className="band">
-        <div className="wrap split">
-          <div><h2>{label.does}</h2><p>{product.does}</p></div>
-          <div><h2>{label.audience}</h2><p>{product.for}</p></div>
-        </div>
-      </section>
-      <section className="band band--sand">
-        <div className="wrap split">
-          <div><h2>{label.includes}</h2><ul className="check-list">{product.includes.map(item => <li key={item}>{item}</li>)}</ul></div>
-          <div><h2>{label.works}</h2><p>{product.works}</p><p className="scope-note">{product.scope}</p></div>
-        </div>
-      </section>
-      <section className="band band--compact">
-        <div className="wrap editorial">
-          <h2>{label.applications}</h2>
-          <ul className="check-list">{product.applications.map(item => <li key={item}>{item}</li>)}</ul>
-        </div>
-      </section>
+      {id === "ai-customer-engagement" ? (
+        <CustomerEngagementSections locale={locale} t={t} />
+      ) : (
+        <>
+          <section className="band">
+            <div className="wrap split">
+              <div><h2>{label.does}</h2><p>{product.does}</p></div>
+              <div><h2>{label.audience}</h2><p>{product.for}</p></div>
+            </div>
+          </section>
+          <section className="band band--sand">
+            <div className="wrap split">
+              <div><h2>{label.includes}</h2><ul className="check-list">{product.includes.map(item => <li key={item}>{item}</li>)}</ul></div>
+              <div><h2>{label.works}</h2><p>{product.works}</p><p className="scope-note">{product.scope}</p></div>
+            </div>
+          </section>
+          {administration ? (
+            <section className="band band--compact">
+              <div className="wrap editorial">
+                <SectionIntro title={administration.featureTitle} label={administration.featureLabel} body={administration.featureBody} />
+                <div className="administration-benefits">
+                  <h3>{administration.benefitsTitle}</h3>
+                  <ul className="check-list">{administration.benefits.map(item => <li key={item}>{item}</li>)}</ul>
+                </div>
+              </div>
+            </section>
+          ) : (
+            <section className="band band--compact">
+              <div className="wrap editorial">
+                <h2>{label.applications}</h2>
+                <ul className="check-list">{product.applications.map(item => <li key={item}>{item}</li>)}</ul>
+              </div>
+            </section>
+          )}
+        </>
+      )}
       <Pricing locale={locale} t={t} id={id} />
       <section className="band band--compact">
         <div className="wrap editorial">

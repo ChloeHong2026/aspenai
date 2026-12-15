@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { casePath, navigation, paths, solutionAt, solutionIds, type Path } from "@/content/site";
+import { casePath, navigation, onboardingCasePath, paths, solutionAt, solutionIds, type Path } from "@/content/site";
 import { getDictionary, htmlLang, type Dictionary, type Locale } from "@/i18n";
+import { OnboardingCasePage } from "./onboarding-case";
 import { AboutPage, CaseDetail, CasesPage, ContactPage, HomePage, ProductPage, ServicesPage, SolutionsPage } from "./site-pages";
 import { SiteFooter, SiteHeader } from "./site-ui";
 
@@ -27,6 +28,7 @@ function pageText(t: Dictionary, path: Path): [string, string] {
     case navigation.solutions: return [t.meta.solutions, t.meta.solutionsBody];
     case navigation.cases: return [t.meta.cases, t.meta.casesBody];
     case casePath: return [t.caseStudy.title, t.caseStudy.description];
+    case onboardingCasePath: return [t.onboardingCase.title, t.onboardingCase.description];
     case navigation.about: return [t.about.title, t.about.description];
     case navigation.contact: return [t.contact.title, t.contact.description];
     default: notFound();
@@ -57,6 +59,7 @@ function PageContent({ locale, path }: { locale: Locale; path: Path }) {
     case navigation.solutions: return <SolutionsPage {...props} />;
     case navigation.cases: return <CasesPage {...props} />;
     case casePath: return <CaseDetail {...props} />;
+    case onboardingCasePath: return <OnboardingCasePage {...props} />;
     case navigation.about: return <AboutPage {...props} />;
     case navigation.contact: return <ContactPage {...props} />;
   }

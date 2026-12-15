@@ -1,6 +1,6 @@
 {
   "shared": {
-    "brand": "Aspen AI",
+    "brand": "Aspen Sync",
     "skip": "Skip to content",
     "navLabel": "Main navigation",
     "nav": {
@@ -11,27 +11,28 @@
       "about": "About",
       "contact": "Contact"
     },
-    "language": "简体中文",
-    "languageLabel": "Read this page in Chinese",
+    "languageLabel": "Language",
     "tagline": "Your External AI Team",
-    "book": "Explore the Enquiry Form",
+    "book": "View the Enquiry Form",
     "explore": "Explore Our AI Solutions",
-    "allSolutions": "Explore All AI Solutions",
     "learn": "Learn More",
     "readCase": "View the Workflow",
     "caseProduct": "Explore AI Marketing Engine",
-    "about": "More About Aspen AI",
     "staging": "Website review preview",
-    "menu": "Menu"
+    "menu": "Menu",
+    "closing": {
+      "title": "Let’s Talk About Your Business",
+      "body": "Discover where AI could make a difference in your everyday operations."
+    }
   },
   "meta": {
-    "home": "Practical AI agents, workflow automation and ongoing support for Australian businesses.",
+    "home": "Aspen Sync builds practical AI workflows for marketing, customer enquiries and everyday operations for Australian service businesses.",
     "services": "AI Services Built Around Your Business",
     "servicesBody": "Identify where AI can help, build the right workflows and support them as your business evolves.",
     "solutions": "AI Solutions for Your Business",
     "solutionsBody": "Find ways to simplify your marketing, customer engagement and everyday operations.",
     "cases": "AI in Action",
-    "casesBody": "Explore an illustrative content-production workflow."
+    "casesBody": "Explore illustrative examples of AI-assisted workflows."
   },
   "products": [
     {
@@ -55,8 +56,8 @@
     },
     {
       "title": "AI Customer Engagement",
-      "status": "Workflow concept",
-      "description": "Organise enquiries and streamline personalised replies and follow-ups.",
+      "status": "Proposed workflow",
+      "description": "Connect incoming customer requests with business knowledge, personalised service delivery and professional approval.",
       "does": "Classify incoming enquiries, identify next steps and prepare replies for a team member to review.",
       "for": "Service businesses that receive recurring customer enquiries and need a consistent follow-up process.",
       "includes": [
@@ -75,14 +76,16 @@
     {
       "title": "AI Business Administration",
       "status": "Workflow concept",
-      "description": "Bring more structure to client onboarding, document organisation and everyday administration.",
-      "does": "Organise routine steps such as creating records, classifying documents and following up on tasks.",
+      "description": "Streamline everyday business operations with AI-powered workflows that organise documents, maintain customer records, coordinate tasks and keep your team informed.",
+      "does": "Connect everyday administrative activities into structured workflows, reducing the need to manually manage information across different systems.",
       "for": "Service teams that rely on recurring administrative checklists and consistent record keeping.",
       "includes": [
-        "Onboarding checklists and folder set-up",
-        "Document classification and record updates",
-        "Task tracking and reminders",
-        "Access and exception handling agreed with your team"
+        "Client administration and record management",
+        "Document organisation and classification",
+        "Task management and follow-up reminders",
+        "Workflow and delivery status tracking",
+        "Business operations summaries",
+        "Human approval and exception handling"
       ],
       "works": "Map the current procedure and agree on what the workflow can handle. Your team reviews exceptions and approves any sensitive changes.",
       "applications": [
@@ -286,114 +289,126 @@
   },
   "home": {
     "hero": {
-      "title": "Make AI Work for Your Business.",
-      "body": "We help businesses reduce manual work and improve efficiency through tailored AI agents and workflow automation. Our services cover strategy, implementation and ongoing optimisation."
+      "title": "Grow Your Business, Not Your Workload.",
+      "body": "From marketing and customer enquiries to everyday operations, we build AI workflows that help your business get more done with less manual work.",
+      "secondary": "See What AI Can Do"
     },
-    "position": {
-      "title": "Think of Us as Your External AI Team.",
-      "body": "We work alongside your business to identify opportunities, implement practical AI solutions and continuously improve the way your team works."
+    "useCases": {
+      "title": "What Could AI Take Off Your Plate?",
+      "body": "Explore how AI could support the work your business does every day.",
+      "cards": [
+        {
+          "title": "Marketing",
+          "body": "Create and repurpose content consistently across channels."
+        },
+        {
+          "title": "Customer Engagement",
+          "body": "Manage enquiries, prepare replies and follow up with leads."
+        },
+        {
+          "title": "Business Administration",
+          "body": "Simplify onboarding, paperwork and repetitive tasks."
+        },
+        {
+          "title": "Service Delivery",
+          "body": "Support document production and professional quality review."
+        },
+        {
+          "title": "Business Intelligence",
+          "body": "Bring reporting and business insights together."
+        },
+        {
+          "title": "Knowledge Management",
+          "body": "Keep company knowledge organised and accessible."
+        }
+      ]
     },
-    "pains": {
-      "title": "What’s Slowing Your Business Down?",
-      "body": "Running a business shouldn’t mean spending most of your time managing repetitive tasks.",
-      "closing": "There may be a better way to work."
+    "featuredCase": {
+      "sectionTitle": "AI in Action",
+      "cta": "Read the Case Study",
+      "description": "How AI can simplify client onboarding, support personalised service planning and reduce repetitive administrative work.",
+      "benefits": [
+        "Less Manual Administration",
+        "Personalised Client Experience",
+        "Consistent Onboarding"
+      ],
+      "title": "Transforming the Customer Onboarding Experience"
     },
     "why": {
-      "title": "Why Aspen AI?",
-      "body": "We combine business process expertise, enterprise automation experience and hands-on AI implementation to build solutions that make sense for your business."
+      "title": "Your AI Expertise. Without an In-house AI Team.",
+      "body": "We work alongside your business to identify opportunities, design AI workflows and help you implement them in your everyday operations.",
+      "values": [
+        {
+          "title": "Built Around Your Business",
+          "body": "We start by understanding your goals and the way your team works."
+        },
+        {
+          "title": "Enterprise Automation Experience",
+          "body": "Professional automation expertise applied to everyday business challenges."
+        },
+        {
+          "title": "Support Beyond Implementation",
+          "body": "Keep your workflows effective through agreed ongoing support and improvements."
+        }
+      ]
     },
     "process": {
-      "title": "From Discovery to Automation",
-      "body": "We start by understanding your business. We test and refine each solution before automating at scale, with human oversight where it matters."
+      "title": "From Your First Idea to a Working AI Solution",
+      "body": "We start small, validate quality and introduce automation progressively.",
+      "steps": [
+        {
+          "title": "Discover",
+          "body": "Understand your goals, current workflows and opportunities for AI."
+        },
+        {
+          "title": "Design",
+          "body": "Design around your systems and agree how to handle data, privacy and access."
+        },
+        {
+          "title": "Pilot",
+          "body": "Test a focused pilot in your business with human oversight."
+        },
+        {
+          "title": "Validate & Refine",
+          "body": "Check output quality and business impact, then adjust based on feedback."
+        },
+        {
+          "title": "Automate",
+          "body": "Roll out validated workflows with approvals, exception handling and escalation."
+        },
+        {
+          "title": "Optimise",
+          "body": "Monitor performance and improve the workflow as your needs evolve."
+        }
+      ]
     },
     "audience": {
       "title": "Who We Help",
-      "body": "For Australian service-based businesses looking to improve the way they operate and grow."
-    },
-    "responsible": {
-      "title": "Designed for Responsible AI Implementation",
-      "body": "We build in human oversight, data and privacy considerations, quality checks and exception handling. Access, approvals and escalation are agreed during implementation."
+      "body": "Designed for service-based businesses that want to grow without unnecessary operational complexity.",
+      "segments": [
+        "Professional Services",
+        "Education & Training",
+        "Coaching & Consulting",
+        "Marketing & Creative Agencies"
+      ]
     },
     "about": {
-      "title": "Practical AI for Everyday Operations",
-      "body": "Aspen AI focuses on practical workflows that fit the way service businesses operate. We start by understanding the work your team does and where it could benefit from AI."
+      "title": "Built on Real Business Experience",
+      "body": "Aspen Sync grew out of our experience running Aspen Careers. We combine enterprise automation expertise with the practical realities of business ownership to help other businesses find better ways of working.",
+      "cta": "Our Story"
     },
     "final": {
-      "title": "Let’s Talk About Your Business",
-      "body": "Discover where AI could make a difference in your everyday operations."
-    },
-    "values": [
-      {
-        "title": "Business First, Technology Second",
-        "body": "We understand your business, people and processes before recommending the right AI solutions."
-      },
-      {
-        "title": "Enterprise Experience, Practical Solutions",
-        "body": "We apply enterprise automation experience to the everyday challenges of service-based businesses."
-      },
-      {
-        "title": "Built to Evolve with Your Business",
-        "body": "Flexible workflows make it easier to improve and adapt as your needs evolve."
-      }
-    ],
-    "steps": [
-      {
-        "title": "Discover",
-        "body": "Understand your goals, current workflows and opportunities for AI."
-      },
-      {
-        "title": "Design",
-        "body": "Shape a solution around your requirements, systems and processes."
-      },
-      {
-        "title": "Pilot",
-        "body": "Test with a focused pilot in a real business environment."
-      },
-      {
-        "title": "Validate & Refine",
-        "body": "Review quality and business impact, then adjust based on feedback."
-      },
-      {
-        "title": "Automate",
-        "body": "Roll out validated workflows with approvals and exception handling."
-      },
-      {
-        "title": "Optimise",
-        "body": "Monitor performance and improve the workflow as needs evolve."
-      }
-    ],
-    "segments": [
-      "Professional services",
-      "Education and training",
-      "Coaching and consulting",
-      "Marketing and creative agencies",
-      "Knowledge-based SMEs"
-    ],
-    "painCards": [
-      {
-        "title": "Too Much Manual Work",
-        "body": "Your team spends valuable time on repetitive administrative tasks."
-      },
-      {
-        "title": "Missed Opportunities",
-        "body": "Customer enquiries and follow-ups are difficult to manage consistently."
-      },
-      {
-        "title": "Disconnected Processes",
-        "body": "Your systems and documents do not work together efficiently."
-      },
-      {
-        "title": "Difficulty Scaling",
-        "body": "Growth can mean more workload and higher operating costs."
-      }
-    ]
+      "title": "What Would You Automate First?",
+      "body": "Tell us about your business. Together, we can identify where AI could make the biggest difference.",
+      "note": "Preview form only. Entries stay in your browser."
+    }
   },
   "about": {
     "title": "Practical AI, Built Around Your Business",
     "description": "We bring together business experience, automation expertise and hands-on implementation to help teams find better ways of working.",
     "storyTitle": "From Business Needs to AI Workflows",
     "story": [
-      "Aspen AI’s approach starts with the recurring work that service businesses need to deliver, such as preparing content, answering enquiries and handling administration.",
+      "Aspen Sync’s approach starts with the recurring work that service businesses need to deliver, such as preparing content, answering enquiries and handling administration.",
       "We design workflows around existing processes, with quality checks and human approval at the steps that matter."
     ],
     "expertiseTitle": "Where Business Meets Technology",
@@ -434,5 +449,247 @@
     "vision": "Our vision is to give businesses practical access to AI through an external implementation partner, without having to build an entire in-house AI team.",
     "ctaTitle": "Let’s Explore What AI Can Do for Your Business",
     "ctaBody": "Whether you are exploring AI or improving an existing workflow, we can help identify opportunities and plan the next steps."
+  },
+  "serviceResponsible": {
+    "title": "Designed for Responsible AI Implementation",
+    "body": "We build in human oversight, data and privacy considerations, quality checks and exception handling. Access, approvals and escalation are agreed during implementation."
+  },
+  "onboardingCase": {
+    "label": "Case Study | AI-Powered Customer Onboarding",
+    "title": "Transforming Customer Onboarding with AI",
+    "description": "Aspen Careers uses an AI-powered workflow to create a personalised digital workspace for each coaching client.",
+    "businessLabel": "Business",
+    "industryLabel": "Industry",
+    "industry": "Career Coaching & Professional Services",
+    "challengeLabel": "The Challenge",
+    "challenge": [
+      "Every Aspen Careers client requires an individual career development plan based on their professional background, experience and career goals.",
+      "Previously, onboarding a new client involved reviewing multiple documents, creating client folders, preparing personalised resources, developing action plans and coordinating ongoing activities.",
+      "As the business grows, repeating this process for every new client can create a significant administrative workload."
+    ],
+    "solutionLabel": "The Solution",
+    "solution": [
+      "Aspen Careers introduced an AI-powered onboarding workflow that turns client information into a personalised digital workspace.",
+      "Once a client's resume, professional background and target career directions are uploaded, the workflow analyses the information and creates a dedicated client folder shared with the client and business owner."
+    ],
+    "resources": [
+      "Personalised career roadmap",
+      "Four-week action plan",
+      "Interview example bank",
+      "Onboarding schedule",
+      "Job application folder",
+      "Supporting resources"
+    ],
+    "solutionClosing": "This gives each client a structured starting point while providing the coach with an organised foundation for service delivery.",
+    "oversightLabel": "Human Oversight",
+    "oversight": "The coach reviews AI-generated materials and retains responsibility for professional recommendations, service decisions and the quality of client deliverables.",
+    "futureLabel": "Future Development: Continuous AI-Assisted Client Support",
+    "future": [
+      "The next stage is to connect ongoing client activity within the shared workspace to AI-assisted assessment and feedback workflows.",
+      "When clients update documents, complete assigned activities or submit new information, the proposed workflow will identify relevant updates, assess progress and prepare personalised feedback for professional review.",
+      "The coach would review and approve the feedback before it is shared with the client.",
+      "The planned workflow would extend AI support into ongoing client engagement and service delivery."
+    ],
+    "before": [
+      "Review client documents and career goals",
+      "Create folders and organise materials manually",
+      "Prepare resources, schedules and action plans",
+      "Coordinate the client’s next steps"
+    ],
+    "after": [
+      "Upload the résumé, professional background and career goals",
+      "Analyse the information and create a shared client workspace",
+      "Prepare the roadmap, schedule, action plan and resources",
+      "The coach reviews materials and makes service decisions"
+    ],
+    "workflowNote": "Illustrative workflow comparison.",
+    "beforeLabel": "Manual Onboarding",
+    "afterLabel": "AI-Assisted Onboarding",
+    "cta": "Explore AI Customer Engagement",
+    "business": "Aspen Careers",
+    "relationship": "Aspen Sync’s founder has run Aspen Careers.",
+    "transformation": {
+      "title": "From Manual Onboarding to AI Automation",
+      "beforeTitle": "Before — Manual Onboarding",
+      "afterTitle": "After — AI-Powered Onboarding",
+      "manualTasks": [
+        "Review the client’s résumé and professional background.",
+        "Assess career goals and target roles.",
+        "Create and organise client folders.",
+        "Prepare a personalised career roadmap.",
+        "Develop a four-week action plan.",
+        "Create an interview example bank.",
+        "Organise application documents and supporting resources.",
+        "Review and share materials with the client."
+      ],
+      "uploadTitle": "Upload client information",
+      "uploadBody": "Upload the client’s résumé, professional background and target career directions.",
+      "triggerTitle": "Trigger the AI onboarding workflow",
+      "reviewTitle": "Professional quality review and approval",
+      "reviewBody": "The coach checks the generated materials and approves them for client use.",
+      "workspaceTitle": "Shared client workspace",
+      "workspaceNote": "Illustration of the automatically generated workspace."
+    },
+    "timing": {
+      "eyebrow": "Business Impact · Founder Estimates",
+      "title": "From a Full Working Day to Around {minutes} Minutes",
+      "traditional": "Traditional Onboarding",
+      "ai": "AI Processing",
+      "review": "Professional Review",
+      "estimated": "Estimated time",
+      "approximately": "Approximately {time}",
+      "under": "Under {time}",
+      "chartTitle": "Estimated total processing time",
+      "chartBefore": "Before",
+      "chartAfter": "After",
+      "chartEstimate": "≈ {time}",
+      "reduction": "Estimated reduction in total processing time of about {percent}",
+      "disclosure": "These are founder estimates. The after total uses {ai} as a planning upper bound for AI processing, plus {review} for professional review. Equivalent deliverables and measured times are pending verification."
+    }
+  },
+  "customerEngagement": {
+    "feature": {
+      "business": "Aspen Careers",
+      "title": "From Customer Request to Service Delivery",
+      "subtitle": "Turn incoming customer requests into personalised professional deliverables through AI-powered workflows.",
+      "status": "Proposed use case",
+      "scenario": "A customer emails Aspen Careers asking for interview preparation support and attaches their résumé and the job description.",
+      "response": "The proposed workflow would identify the request, analyse the attachments, trigger production of an Interview Toolbox and prepare it for professional approval and delivery."
+    },
+    "challenge": {
+      "title": "The Challenge",
+      "body": "Professional service teams often review emails, analyse documents, prepare personalised deliverables, check quality and coordinate follow-up for each request. The workload grows as more customers need support."
+    },
+    "solution": {
+      "title": "The Proposed Solution",
+      "body": "Connect incoming enquiries to service delivery. The workflow would identify the customer and their requirements, retrieve relevant business knowledge and trigger the appropriate service workflow. A professional would still review and approve each deliverable before release."
+    },
+    "workflow": {
+      "title": "From Manual Service Delivery to an AI Workflow",
+      "before": "Before: Manual Service Delivery",
+      "after": "After: Proposed AI-Powered Service Delivery",
+      "tasks": [
+        "Review the incoming customer email.",
+        "Download the résumé and job description.",
+        "Review the candidate’s background.",
+        "Analyse the job requirements.",
+        "Identify relevant competencies.",
+        "Prepare interview questions.",
+        "Develop personalised response guidance.",
+        "Format and review the Interview Toolbox.",
+        "Send the completed materials to the customer.",
+        "Update customer records."
+      ],
+      "request": {
+        "title": "Incoming Customer Request",
+        "body": "The customer emails their request, résumé and job description."
+      },
+      "engagement": {
+        "title": "AI Customer Engagement",
+        "tasks": [
+          "Identify the customer and classify the request.",
+          "Verify service entitlement or payment status.",
+          "Check that the required documents have been provided.",
+          "Retrieve relevant customer information from the authorised client folder where available.",
+          "Trigger the appropriate service delivery workflow."
+        ]
+      },
+      "production": {
+        "title": "AI Professional Service Delivery",
+        "tasks": [
+          "Analyse the résumé and job description.",
+          "Identify relevant competencies and candidate evidence.",
+          "Generate targeted interview questions.",
+          "Prepare STAR response guidance.",
+          "Identify evidence gaps and follow-up questions.",
+          "Generate a formatted Interview Toolbox."
+        ]
+      },
+      "quality": {
+        "title": "Quality Assurance",
+        "body": "Check alignment with the job description, factual accuracy, evidence quality, completeness and formatting."
+      },
+      "approval": {
+        "title": "Human Review & Approval",
+        "body": "A professional reviews the generated Interview Toolbox, makes any necessary changes and approves it for release."
+      },
+      "delivery": {
+        "title": "Customer Delivery",
+        "tasks": [
+          "Save the approved document to the authorised client folder.",
+          "Send the approved document to the customer.",
+          "Update the service delivery record.",
+          "Prepare follow-up actions where appropriate."
+        ]
+      },
+      "deliverable": {
+        "title": "Interview Toolbox",
+        "note": "Proposed contents of the deliverable.",
+        "contents": [
+          "Targeted interview questions",
+          "STAR response guidance",
+          "Evidence gaps and follow-up questions"
+        ]
+      }
+    },
+    "timing": {
+      "eyebrow": "Business Impact · Illustrative Scenario",
+      "title": "From Hours of Manual Work to Minutes of AI Processing",
+      "traditional": "Traditional Manual Processing",
+      "ai": "AI Processing Target",
+      "review": "Professional Review Target",
+      "chartTitle": "Illustrative total processing time",
+      "chartBefore": "Manual processing",
+      "chartAfter": "Total target processing time",
+      "chartEstimate": "≈ {time}",
+      "reduction": "Potential reduction in total processing time of about {percent}",
+      "disclosure": "This is a hypothetical planning scenario. The workflow and timing assumptions require testing and measurement."
+    },
+    "connected": {
+      "title": "How Aspen Sync Solutions Work Together",
+      "request": "Customer Request",
+      "quality": "AI Quality Assurance & Human Approval",
+      "delivery": "Customer Delivery"
+    },
+    "industries": {
+      "title": "Potential Applications Across Industries",
+      "body": "The same approach could support other professional services.",
+      "items": [
+        {
+          "title": "Career Coaching",
+          "body": "Interview preparation documents"
+        },
+        {
+          "title": "Marketing Agencies",
+          "body": "Campaign proposals"
+        },
+        {
+          "title": "Consulting Firms",
+          "body": "Initial assessment reports"
+        },
+        {
+          "title": "Education & Training",
+          "body": "Personalised learning plans"
+        },
+        {
+          "title": "Accounting Firms",
+          "body": "Document checklists and review summaries"
+        }
+      ]
+    }
+  },
+  "businessAdministration": {
+    "headline": "Less Administration. More Time for Your Business.",
+    "featureLabel": "Featured Use Case",
+    "featureTitle": "From Scattered Business Tasks to a Centralised Operations Hub",
+    "featureBody": "Explore how AI-assisted workflows could transform incoming emails, document updates and business activities into organised records, tracked tasks and actionable daily updates.",
+    "benefitsTitle": "Business Benefits",
+    "benefits": [
+      "Reduce repetitive administrative work.",
+      "Improve consistency across business records.",
+      "Maintain visibility of outstanding tasks.",
+      "Give business owners more time to focus on growth and customer service."
+    ],
+    "cta": "Discover What You Can Automate"
   }
 }

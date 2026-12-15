@@ -16,7 +16,3 @@ export function getDictionary(locale: Locale) {
 export function localePath(locale: Locale, path: Path) {
   return locale === "en" ? path : `/zh${path}`;
 }
-
-export function otherLocale(locale: Locale): Locale {
-  return locale === "en" ? "zh" : "en";
-}

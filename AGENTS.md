@@ -1,4 +1,4 @@
-# Aspen AI website
+# Aspen Sync website
 
 This Next.js static site contains a bilingual review preview in English and Simplified Chinese. The original website skill and templates live in `.agents/skills/build-business-website/`.
 

@@ -55,6 +55,9 @@ const [en, zh] = languages.map(load);
 if (en && zh) {
   compare(en, zh, "$");
   if (en.products?.length !== 6) errors.push("The solutions portfolio must describe all six solution routes.");
+  if (en.home?.useCases?.cards?.length !== en.products?.length) {
+    errors.push("The homepage must include a use case for each solution route.");
+  }
   checkImages(en, "en.json");
   checkImages(zh, "zh.json");
 }

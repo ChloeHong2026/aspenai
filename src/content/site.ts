@@ -11,6 +11,8 @@ export type SolutionId = (typeof solutionIds)[number];
 export type SolutionPath = `/solutions/${SolutionId}/`;
 
 export const casePath = "/case-studies/livestream-content-workflow/" as const;
+export const onboardingCasePath = "/case-studies/ai-customer-onboarding/" as const;
+export const customerEngagementPath = "/solutions/ai-customer-engagement/" satisfies SolutionPath;
 
 export const navigation = {
   home: "/",
@@ -22,7 +24,7 @@ export const navigation = {
 } as const;
 
 export const solutionPaths = solutionIds.map((id): SolutionPath => `/solutions/${id}/`);
-export const paths = [...Object.values(navigation), ...solutionPaths, casePath];
+export const paths = [...Object.values(navigation), ...solutionPaths, casePath, onboardingCasePath];
 export type Path = (typeof paths)[number];
 
 export function staticParams() {
