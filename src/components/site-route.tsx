@@ -3,8 +3,10 @@ import { notFound } from "next/navigation";
 import { casePath, navigation, onboardingCasePath, paths, solutionAt, solutionIds, type Path } from "@/content/site";
 import { getDictionary, htmlLang, type Dictionary, type Locale } from "@/i18n";
 import { AboutPage } from "./about-page";
+import { HomePage } from "./home-page";
 import { OnboardingCasePage } from "./onboarding-case";
-import { CaseDetail, CasesPage, ContactPage, HomePage, ProductPage, ServicesPage, SolutionsPage } from "./site-pages";
+import { PricingPage } from "./pricing-page";
+import { CaseDetail, CasesPage, ContactPage, ProductPage, ServicesPage, SolutionsPage } from "./site-pages";
 import { SiteFooter, SiteHeader } from "./site-ui";
 
 export type RouteProps = { params: Promise<{ segments?: string[] }> };
@@ -27,6 +29,7 @@ function pageText(t: Dictionary, path: Path): [string, string] {
     case navigation.home: return [t.shared.tagline, t.meta.home];
     case navigation.services: return [t.meta.services, t.meta.servicesBody];
     case navigation.solutions: return [t.meta.solutions, t.meta.solutionsBody];
+    case navigation.pricing: return [t.shared.nav.pricing, t.pricingPage.description];
     case navigation.cases: return [t.meta.cases, t.meta.casesBody];
     case casePath: return [t.caseStudy.title, t.caseStudy.description];
     case onboardingCasePath: return [t.onboardingCase.title, t.onboardingCase.description];
@@ -58,6 +61,7 @@ function PageContent({ locale, path }: { locale: Locale; path: Path }) {
     case navigation.home: return <HomePage {...props} />;
     case navigation.services: return <ServicesPage {...props} />;
     case navigation.solutions: return <SolutionsPage {...props} />;
+    case navigation.pricing: return <PricingPage {...props} />;
     case navigation.cases: return <CasesPage {...props} />;
     case casePath: return <CaseDetail {...props} />;
     case onboardingCasePath: return <OnboardingCasePage {...props} />;

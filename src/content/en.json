@@ -6,32 +6,42 @@
     "nav": {
       "home": "Home",
       "services": "Services",
-      "solutions": "Solutions",
+      "solutions": "AI Solutions",
+      "pricing": "Pricing",
       "cases": "Case Studies",
       "about": "About",
       "contact": "Contact"
     },
     "languageLabel": "Language",
     "tagline": "Your External AI Team",
-    "book": "View the Enquiry Form",
     "learn": "Learn More",
     "readCase": "View the Workflow",
     "caseProduct": "Explore AI Marketing Engine",
-    "staging": "Website review preview",
     "menu": "Menu",
     "closing": {
       "title": "Let’s Talk About Your Business",
       "body": "Discover where AI could make a difference in your everyday operations."
+    },
+    "footer": {
+      "tagline": "Your External AI Team.",
+      "body": "AI agents and business automation solutions designed to help businesses work smarter, operate more efficiently and grow with confidence.",
+      "location": "Melbourne, Australia",
+      "company": "Company",
+      "about": "About Us",
+      "copyright": "© Aspen Sync. All rights reserved."
+    },
+    "consultation": {
+      "cta": "Request a Free AI Consultation"
     }
   },
   "meta": {
-    "home": "Aspen Sync builds practical AI workflows for marketing, customer enquiries and everyday operations for Australian small and medium-sized businesses.",
-    "services": "AI Services Built Around Your Business",
-    "servicesBody": "Identify where AI can help, build the right workflows and support them as your business evolves.",
+    "home": "We design, build and implement AI agents and automated workflows that help small and medium-sized businesses streamline marketing, customer service and everyday operations.",
+    "services": "Three Ways to Work With Us",
+    "servicesBody": "Whether you’re taking your first step into AI or looking to automate an entire business process, we offer flexible ways to support your business.",
     "solutions": "AI Solutions for Your Business",
     "solutionsBody": "Explore how AI can support everyday business operations, from marketing and customer engagement to service delivery and decision-making.",
     "cases": "AI in Action",
-    "casesBody": "Explore illustrative examples of AI-assisted workflows."
+    "casesBody": "Explore how businesses use AI-assisted workflows."
   },
   "products": [
     {
@@ -70,7 +80,7 @@
       "scope": "Confirm source data quality, reporting metrics and permitted integrations before using AI outputs to support decisions."
     },
     {
-      "title": "AI Knowledge Management",
+      "title": "AI Knowledge Assistant",
       "description": "Help staff find, use and maintain company knowledge across documents, procedures and approved systems.",
       "does": "Connect approved knowledge sources so teams can search them, ask questions and prepare consistent answers or training materials.",
       "for": "Businesses with information spread across drives, documents and internal systems, especially as teams and products grow.",
@@ -79,16 +89,40 @@
   ],
   "services": [
     {
-      "title": "AI Strategy & Business Audit",
-      "body": "Understand your processes, identify opportunities and prioritise a practical roadmap. Deliverables may include a workflow assessment, opportunity map and recommended pilot scope."
+      "title": "AI Quick Start",
+      "tagline": "Start with one workflow.",
+      "body": "Identify and automate a specific business task. A practical first step for businesses exploring AI.",
+      "model": "One-off project",
+      "items": [
+        "Workflow assessment",
+        "AI setup and configuration",
+        "Testing and guidance",
+        "Training and handover"
+      ]
     },
     {
-      "title": "AI Agent & Workflow Implementation",
-      "body": "Design, configure and test AI workflows around your business. We agree on integrations, quality criteria, human approvals, training and handover before implementation."
+      "title": "Custom AI Solutions",
+      "tagline": "Transform an entire business process.",
+      "body": "We design and implement customised AI agents and end-to-end workflows tailored to your business, systems and operational needs.",
+      "model": "Project-based implementation",
+      "items": [
+        "Workflow and solution design",
+        "Custom AI agent development",
+        "System integration and testing",
+        "Implementation and training"
+      ]
     },
     {
       "title": "Managed AI Services",
-      "body": "Monitor and maintain agreed workflows, troubleshoot issues and make scoped improvements. Additional development and third-party costs are quoted separately."
+      "tagline": "Your ongoing external AI team.",
+      "body": "Keep your AI workflows running effectively with ongoing support, maintenance and continuous improvement as your business evolves.",
+      "model": "Monthly management",
+      "items": [
+        "Workflow monitoring",
+        "Troubleshooting and maintenance",
+        "Ongoing optimisation",
+        "New automation opportunities"
+      ]
     }
   ],
   "caseStudy": {
@@ -160,31 +194,156 @@
     ],
     "note": "Third-party software, API usage and additional development may be quoted separately. Pricing, timelines and inclusions are confirmed in a tailored proposal."
   },
+  "pricingPage": {
+    "description": "Start with one AI workflow, build a custom AI agent or get ongoing support for your live workflows. We agree the final scope and costs with you after a free consultation.",
+    "scope": "All prices are in AUD and exclude GST. Listed rates are starting prices. Final scope and fees are agreed through consultation.",
+    "from": "From",
+    "viewPricing": "View Pricing",
+    "implementation": {
+      "title": "One-off Implementation",
+      "description": "Choose a simple first workflow or a custom agent built around your existing tools and processes.",
+      "quickStartScope": "For one simple AI workflow.",
+      "offers": [
+        {
+          "price": "AUD $495 one-off",
+          "summary": "Set up one simple AI workflow, with testing and a handover so your team can use it.",
+          "details": "Explore AI Quick Start"
+        },
+        {
+          "price": "From AUD $1,500 per custom AI agent",
+          "summary": "Design and build a custom AI agent, with agreed integrations, testing and training.",
+          "details": "Explore Custom AI Solutions"
+        }
+      ]
+    },
+    "managed": {
+      "title": "Managed AI Plans",
+      "headline": "Your External AI Team, Every Month.",
+      "description": "Ongoing monitoring, maintenance and scoped improvements for the live agents and workflows agreed in your plan.",
+      "summary": "Plans cover agreed workflow monitoring, troubleshooting, maintenance and improvements, plus identifying new automation opportunities. Setup and running costs are separate unless included in your proposal.",
+      "compare": "Compare Plans & Pricing",
+      "inclusionsTitle": "What Ongoing Management Covers",
+      "scope": "Your proposal specifies which workflows are covered, how monitoring and maintenance are handled, and the scope of support and improvements.",
+      "plans": [
+        {
+          "name": "Essential",
+          "price": "AUD $399/month",
+          "coverage": "Includes one live AI agent."
+        },
+        {
+          "name": "Growth",
+          "price": "AUD $799/month",
+          "coverage": "Includes up to two live AI agents."
+        },
+        {
+          "name": "Scale",
+          "price": "Custom pricing",
+          "coverage": "For three or more AI agents or complex connected workflows."
+        }
+      ]
+    },
+    "examples": {
+      "title": "What Could an AI Agent Do?",
+      "description": "These examples show what a scoped agent could support. We confirm the systems, data access and review steps with your team.",
+      "items": [
+        "Triage client enquiries, draft replies and flag cases that need a person to review them.",
+        "Organise incoming documents, update agreed records and turn follow-ups into tracked tasks.",
+        "Answer staff questions from approved procedures and point them to the relevant source documents."
+      ]
+    },
+    "costs": {
+      "title": "Additional Costs",
+      "description": "Initial implementation and running costs are separate from monthly management unless explicitly included in your agreed proposal.",
+      "items": [
+        "Initial project or agent implementation",
+        "Third-party software licences and subscriptions",
+        "Hosting and infrastructure",
+        "AI model and other API usage"
+      ]
+    },
+    "ownership": {
+      "label": "Ownership & Transparency",
+      "title": "Your Business. Your AI. Your Control.",
+      "cards": [
+        {
+          "title": "You Own Your Custom Solution",
+          "body": "You own the deliverables developed specifically for your business and identified in your agreement, subject to the agreed licensing and commercial terms. Third-party software, underlying AI models and Aspen Sync’s reusable frameworks remain with their respective owners."
+        },
+        {
+          "title": "Your Data, Your Control",
+          "body": "Your business retains ownership of its data. We agree up front which systems can access it, who can use it and where it is stored."
+        },
+        {
+          "title": "Transparent Pricing",
+          "body": "Your proposal identifies the cost of implementation, any monthly management fees and separate costs for software, hosting and API usage."
+        },
+        {
+          "title": "Built for Business Continuity",
+          "body": "We agree on hosting, account access, documentation and handover arrangements up front, including what happens if your management plan changes or ends."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Pricing FAQs",
+      "items": [
+        {
+          "question": "How is my final price set?",
+          "answer": "We start with your goals, current systems and workflow complexity. Your proposal sets out the final scope, deliverables and fees. All prices are listed in Australian dollars and exclude GST."
+        },
+        {
+          "question": "Is initial setup included in a monthly plan?",
+          "answer": "Initial implementation is quoted separately unless your proposal explicitly includes it. The monthly plan covers the agreed management of your live agents and workflows."
+        },
+        {
+          "question": "Who pays for hosting, subscriptions and API usage?",
+          "answer": "These costs are separate unless explicitly included in your agreed proposal. We confirm who sets up and pays for each service, and who controls the accounts."
+        },
+        {
+          "question": "What will my business own?",
+          "answer": "You own the specifically developed deliverables identified in your agreement, subject to the agreed licensing and commercial terms. Third-party software, underlying AI models and Aspen Sync’s reusable frameworks remain with their respective owners."
+        },
+        {
+          "question": "What happens if I change or end my management plan?",
+          "answer": "Your proposal sets out maintenance responsibilities, handover arrangements, account access and any dependencies on hosting or third-party licences."
+        }
+      ]
+    },
+    "closing": {
+      "title": "Find the Right Starting Point",
+      "body": "Tell us what you’d like to automate. We’ll discuss the scope, costs and ongoing support your business needs."
+    }
+  },
   "contact": {
-    "title": "Let’s Talk About Your Business",
-    "description": "Tell us a little about your business and the workflow you would like to improve. This information helps prepare for an initial conversation.",
-    "label": "Enquiry",
-    "required": "Required fields are marked with an asterisk.",
+    "title": "Let's Talk About Your Business.",
+    "description": "Tell us a little about your business and the challenges you'd like to solve with AI. We'll be in touch to arrange a free 30-minute consultation.",
+    "label": "Request a Consultation",
+    "required": "Fields marked * are required.",
     "fields": {
-      "name": "Name",
-      "email": "Business email",
-      "company": "Company name",
-      "challenge": "Business challenge",
-      "website": "Business website",
-      "industry": "Industry",
-      "team": "Team size",
-      "solution": "Interested solution",
-      "tools": "Current tools and systems",
-      "outcome": "Expected outcome"
+      "name": "Full Name",
+      "email": "Business Email",
+      "company": "Business Name",
+      "website": "Website (Optional)",
+      "solution": "AI Solution of Interest",
+      "challenge": "Business Challenges or Automation Requirements"
     },
     "choose": "Select a solution",
-    "more": "Add optional business details",
-    "policy": "This preview only checks your entries in this browser. It does not send or store them. Please avoid entering sensitive information.",
-    "consent": "I understand how this preview handles my entries.",
-    "submit": "Test enquiry",
-    "success": "Your enquiry passed the preview checks. No information was sent or saved.",
-    "reset": "Test another enquiry",
-    "invalid": "Enter your name, company and business challenge to continue."
+    "undecided": "I’m not sure yet",
+    "policy": "This form prepares a draft using the information you enter. Choose your email service and send the message from your own account. We use the email you send to respond to your enquiry and arrange your consultation. Please leave out passwords and sensitive client details.",
+    "submit": "Prepare Email Draft",
+    "invalid": "Please complete all required fields and try again.",
+    "draft": {
+      "title": "Your email draft is ready.",
+      "instructions": "Open the draft in your email service, review the details, then click Send.",
+      "recipient": "To",
+      "subject": "Aspen Sync | Free AI consultation request",
+      "gmail": "Open in Gmail",
+      "outlook": "Open in Outlook",
+      "defaultApp": "Use my email app",
+      "body": "Email message",
+      "copy": "Copy message",
+      "copied": "Message copied.",
+      "copyError": "Select the text above to copy it manually."
+    }
   },
   "productLabels": {
     "does": "What It Does",
@@ -211,43 +370,91 @@
   },
   "home": {
     "hero": {
+      "location": "AI AGENTS & BUSINESS AUTOMATION · MELBOURNE, AUSTRALIA",
+      "positioning": "Your External AI Team.",
       "title": "Grow Your Business, Not Your Workload.",
-      "body": "From marketing and customer enquiries to everyday operations, we build AI workflows that help your business get more done with less manual work.",
-      "secondary": "See What AI Can Do"
+      "body": "We design, build and implement AI agents and automated workflows that help small and medium-sized businesses streamline marketing, customer service and everyday operations.",
+      "support": "Get more done, reduce repetitive work and grow your business without unnecessary operational complexity.",
+      "secondary": "Explore AI Solutions"
     },
     "useCases": {
+      "label": "AI Solutions",
       "title": "What Could AI Take Off Your Plate?",
-      "body": "Explore how AI can support everyday business operations, from marketing and customer engagement to service delivery and decision-making.",
+      "body": "Explore practical AI solutions designed to support different areas of your business. Start with one workflow or connect multiple solutions as your business grows.",
+      "cta": "Explore Solution",
+      "all": "View All AI Solutions",
       "cards": [
         {
-          "title": "Marketing",
+          "title": "AI Marketing Engine",
+          "shortTitle": "Marketing",
           "tagline": "Create more. Reach further.",
-          "body": "Content creation, campaign planning, image and video production, and marketing automation."
+          "body": "Streamline content creation and marketing operations, from planning to production.",
+          "items": [
+            "Content planning and creation",
+            "Video repurposing",
+            "Image and creative production",
+            "Campaign automation"
+          ]
         },
         {
-          "title": "Customer Engagement",
+          "title": "AI Customer Engagement",
+          "shortTitle": "Customer Engagement",
           "tagline": "Respond faster. Connect better.",
-          "body": "Customer enquiries, personalised responses, lead qualification and follow-ups."
+          "body": "Manage customer enquiries and follow-ups with intelligent, context-aware communication.",
+          "items": [
+            "Customer enquiry management",
+            "Personalised email responses",
+            "Lead qualification",
+            "Automated follow-ups"
+          ]
         },
         {
-          "title": "Business Administration",
+          "title": "AI Business Administration",
+          "shortTitle": "Business Administration",
           "tagline": "Less admin. More productivity.",
-          "body": "Document management, routine tasks, scheduling and internal workflow automation."
+          "body": "Reduce repetitive administrative work and keep everyday business operations organised.",
+          "items": [
+            "Document and file management",
+            "Scheduling and reminders",
+            "Routine task automation",
+            "Internal workflow coordination"
+          ]
         },
         {
-          "title": "Service Delivery",
+          "title": "AI Service Delivery",
+          "shortTitle": "Service Delivery",
           "tagline": "Deliver consistently. Scale confidently.",
-          "body": "Personalised deliverables, document generation, quality checks and service workflows."
+          "body": "Automate key stages of your client service journey while maintaining a personalised experience.",
+          "items": [
+            "Client onboarding",
+            "Personalised service plans",
+            "Document generation and review",
+            "Client progress management"
+          ]
         },
         {
-          "title": "Business Intelligence",
+          "title": "AI Business Intelligence",
+          "shortTitle": "Business Intelligence",
           "tagline": "Turn data into better decisions.",
-          "body": "Performance reporting, data analysis, trend identification and actionable insights."
+          "body": "Transform business information into meaningful insights and actionable recommendations.",
+          "items": [
+            "Automated reporting",
+            "Business performance analysis",
+            "Trend identification",
+            "Decision support"
+          ]
         },
         {
-          "title": "Knowledge Management",
+          "title": "AI Knowledge Assistant",
+          "shortTitle": "Knowledge Assistant",
           "tagline": "Your business knowledge, within reach.",
-          "body": "Internal knowledge search, SOPs, team resources and AI-powered business assistants."
+          "body": "Make your existing business knowledge easier to access, understand and use.",
+          "items": [
+            "Intelligent document search",
+            "Internal knowledge management",
+            "SOPs and business resources",
+            "AI-powered team assistants"
+          ]
         }
       ]
     },
@@ -263,72 +470,123 @@
       "title": "Transforming the Customer Onboarding Experience"
     },
     "why": {
+      "label": "Why Aspen Sync",
       "title": "Your AI Expertise. Without an In-house AI Team.",
-      "body": "We work alongside your business to identify opportunities, design AI workflows and help you implement them in your everyday operations.",
+      "body": "We combine enterprise automation expertise with firsthand business experience to deliver practical AI solutions built around the way your business works.",
+      "cta": "Learn More About Aspen Sync",
       "values": [
         {
-          "title": "Built Around Your Business",
-          "body": "We start by understanding your goals and the way your team works."
+          "title": "Enterprise Automation Expertise",
+          "body": "Professional experience in automation, workflow design and process optimisation, applied to everyday business challenges."
         },
         {
-          "title": "Enterprise Automation Experience",
-          "body": "Professional automation expertise applied to everyday business challenges."
+          "title": "Built on Real Business Experience",
+          "body": "Our work draws on the challenges we’ve faced as business owners and the AI workflows we’ve built to address them."
+        },
+        {
+          "title": "Designed Around Your Business",
+          "body": "We build solutions around your existing tools, people and processes."
         },
         {
           "title": "Support Beyond Implementation",
-          "body": "Keep your workflows effective through agreed ongoing support and improvements."
+          "body": "We help you keep workflows effective through agreed oversight, maintenance and ongoing improvement."
         }
       ]
     },
     "process": {
-      "title": "From Your First Idea to a Working AI Solution",
-      "body": "We start small, validate quality and introduce automation progressively.",
+      "label": "How It Works",
+      "title": "From Your First Idea to a Working AI Solution.",
+      "body": "We start with your business needs, validate what works and introduce automation progressively.",
+      "cta": "Start Your AI Journey",
       "steps": [
         {
           "title": "Discover",
-          "body": "Understand your goals, current workflows and opportunities for AI."
+          "body": "We learn how your business operates, identify repetitive tasks and assess where AI can create the most value. Together, we determine the right starting point."
         },
         {
-          "title": "Design",
-          "body": "Design around your systems and agree how to handle data, privacy and access."
+          "title": "Design & Build",
+          "body": "We design and implement AI workflows around your existing processes and systems, with appropriate testing, human oversight and approval before rollout."
         },
         {
-          "title": "Pilot",
-          "body": "Test a focused pilot in your business with human oversight."
-        },
-        {
-          "title": "Validate & Refine",
-          "body": "Check output quality and business impact, then adjust based on feedback."
-        },
-        {
-          "title": "Automate",
-          "body": "Roll out validated workflows with approvals, exception handling and escalation."
-        },
-        {
-          "title": "Optimise",
-          "body": "Monitor performance and improve the workflow as your needs evolve."
+          "title": "Manage & Improve",
+          "body": "We provide ongoing support where required, monitor workflow performance and identify opportunities for continuous improvement as your business evolves."
         }
       ]
     },
     "audience": {
-      "title": "Who We Help",
-      "body": "Designed for small and medium-sized businesses that want to grow without unnecessary operational complexity.",
+      "label": "Who We Help",
+      "title": "Built for Businesses Ready to Work Smarter.",
+      "body": "We work with small and medium-sized businesses looking to reduce manual work, improve operational efficiency and grow without unnecessary complexity.",
+      "prompt": "Not sure where AI fits into your business? We’ll help you identify the right place to start.",
+      "cta": "Discuss Your Business",
       "segments": [
-        "Professional Services",
-        "Education & Training",
-        "Coaching & Consulting",
-        "Marketing & Creative Agencies"
+        {
+          "title": "Professional Services",
+          "body": "Streamline client onboarding, document preparation, customer communication and administrative workflows."
+        },
+        {
+          "title": "Education & Training",
+          "body": "Support personalised learning plans, student communication, progress tracking and resource management."
+        },
+        {
+          "title": "Coaching & Consulting",
+          "body": "Automate client service workflows, personalised deliverables, progress management and follow-ups."
+        },
+        {
+          "title": "Marketing & Creative Agencies",
+          "body": "Accelerate content production, campaign planning, reporting and creative operations."
+        }
       ]
-    },
-    "about": {
-      "title": "Built on Real Business Experience",
-      "body": "Aspen Sync grew out of our experience running Aspen Careers. We combine enterprise automation expertise with the practical realities of business ownership to help other businesses find better ways of working.",
-      "cta": "Our Story"
     },
     "final": {
       "title": "What Would You Automate First?",
-      "body": "Tell us about your business. Together, we can identify where AI could make the biggest difference.",
-      "note": "Preview form only. Entries stay in your browser."
+      "body": "Tell us about your business, your challenges and the tasks that take up too much of your time. Together, we can identify practical AI solutions that make a meaningful difference.",
+      "note": "Start with a conversation."
+    },
+    "services": {
+      "label": "Our Services",
+      "title": "Three Ways to Work With Us",
+      "body": "Whether you’re taking your first step into AI or looking to automate an entire business process, we offer flexible ways to support your business."
+    },
+    "cases": {
+      "label": "AI in Action",
+      "title": "Built in Real Businesses. Designed for Real Results.",
+      "body": "Explore the workflows we use at Aspen Careers and a proposed next step for managing client emails.",
+      "read": "Read Case Study",
+      "explore": "Explore Workflow",
+      "all": "View All Case Studies",
+      "cards": [
+        {
+          "category": "AI Service Delivery",
+          "title": "From Manual Career Coaching to AI-Powered Client Service Delivery",
+          "body": "The onboarding workflow prepares personalised career plans and client materials. Weekly progress tracking, document reviews and ongoing communication are planned extensions.",
+          "steps": [
+            "Client intake",
+            "Personalised plan",
+            "Coach review"
+          ]
+        },
+        {
+          "category": "AI Marketing",
+          "title": "From One Livestream to Around 20 Short Videos",
+          "body": "A content production workflow that turns long-form recordings into short videos through topic analysis, titles, captions and brand-aligned editing.",
+          "steps": [
+            "Livestream",
+            "Short clips",
+            "Editorial review"
+          ]
+        },
+        {
+          "category": "AI Customer Engagement",
+          "title": "Intelligent Email & Client Management",
+          "body": "A proposed email workflow that would read client enquiries in context, recommend a next step and draft personalised replies for review.",
+          "steps": [
+            "Client enquiry",
+            "Suggested reply",
+            "Human approval"
+          ]
+        }
+      ]
     }
   },
   "about": {

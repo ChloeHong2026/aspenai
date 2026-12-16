@@ -64,7 +64,7 @@ export function AboutPage({ locale, t }: Localized) {
           </div>
           <div>
             {mission.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
-            <Link className="button button--dark" href={localePath(locale, navigation.contact)}>{mission.cta}</Link>
+            <Link className="button button--dark" href={localePath(locale, navigation.contact)}>{t.shared.consultation.cta}</Link>
           </div>
         </div>
       </section>

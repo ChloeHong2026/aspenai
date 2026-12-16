@@ -1,106 +1,35 @@
-import Image from "next/image";
 import Link from "next/link";
-import { casePath, enquiryHref, heroImage, navigation, solutionIds, solutionPaths, type SolutionId } from "@/content/site";
+import { casePath, enquiryHref, navigation, serviceIds, solutionIds, solutionPaths, type SolutionId } from "@/content/site";
 import { localePath } from "@/i18n";
-import { asset } from "@/lib/asset";
 import EnquiryForm from "./enquiry-form";
 import { SolutionOverview } from "./solution-overview";
 import { OnboardingFeature } from "./onboarding-case";
+import { ServicePrice, servicePriceLink } from "./pricing-page";
 import {
-  BookLink, Closing, InfoGrid, PageHero, SectionIntro, SolutionCards, WorkflowFigure, type Localized,
+  Closing, ConsultationLink, PageHero, SectionIntro, SolutionCards, WorkflowFigure, type Localized,
 } from "./site-ui";
-
-export function HomePage({ locale, t }: Localized) {
-  const h = t.home;
-  return (
-    <>
-      <section className="home-hero">
-        <div className="home-hero__art">
-          <Image src={asset(heroImage)} alt="" fill preload sizes="(max-width: 700px) 100vw, 66vw" />
-        </div>
-        <div className="wrap home-hero__layout">
-          <div className="home-hero__content">
-            <p className="eyebrow">{t.shared.tagline}</p>
-            <h1>{h.hero.title}</h1>
-            <p className="hero-copy">{h.hero.body}</p>
-            <div className="actions">
-              <BookLink locale={locale} t={t} />
-              <a className="button button--outline" href="#ai-solutions">{h.hero.secondary}</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="ai-solutions" className="band band--sand">
-        <div className="wrap">
-          <SectionIntro title={h.useCases.title} body={h.useCases.body} />
-          <SolutionCards locale={locale} t={t} />
-        </div>
-      </section>
-
-      <OnboardingFeature locale={locale} t={t} />
-
-      <section className="band band--sand">
-        <div className="wrap">
-          <SectionIntro title={h.why.title} body={h.why.body} />
-          <InfoGrid items={h.why.values} />
-        </div>
-      </section>
-
-      <section className="band">
-        <div className="wrap">
-          <SectionIntro title={h.process.title} body={h.process.body} />
-          <ol className="process-list">
-            {h.process.steps.map((step, i) => (
-              <li key={step.title}>
-                <span className="process-step" aria-hidden="true">{i + 1}</span>
-                <h3>{step.title}</h3>
-                <p>{step.body}</p>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
-
-      <section className="band band--sand band--compact">
-        <div className="wrap editorial">
-          <SectionIntro title={h.audience.title} body={h.audience.body} />
-          <ul className="audience-list audience-list--segments">
-            {h.audience.segments.map(name => <li key={name}>{name}</li>)}
-          </ul>
-        </div>
-      </section>
-
-      <section className="band band--compact">
-        <div className="wrap editorial">
-          <h2>{h.about.title}</h2>
-          <div>
-            <p>{h.about.body}</p>
-            <Link className="text-link" href={localePath(locale, navigation.about)}>{h.about.cta}</Link>
-          </div>
-        </div>
-      </section>
-
-      <Closing locale={locale} t={t} title={h.final.title} body={h.final.body} note={h.final.note} />
-    </>
-  );
-}
 
 export function ServicesPage({ locale, t }: Localized) {
   return (
     <>
       <PageHero title={t.meta.services} body={t.meta.servicesBody} label={t.shared.nav.services}>
-        <BookLink locale={locale} t={t} />
+        <ConsultationLink locale={locale} t={t} />
       </PageHero>
       <section className="band">
         <div className="wrap service-list">
           {t.services.map((service, i) => (
-            <article key={service.title} className="service-row">
-              <span className="service-index" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
-              <h2>{service.title}</h2>
-              <p>{service.body}</p>
+            <article key={serviceIds[i]} id={serviceIds[i]} className="service-row service-detail-row">
+              <div><p className="eyebrow">{service.model}</p><h2>{service.title}</h2></div>
+              <div>
+                <p><strong>{service.tagline}</strong></p>
+                <p>{service.body}</p>
+                <ul className="check-list">{service.items.map(item => <li key={item}>{item}</li>)}</ul>
+                <ServicePrice t={t} index={i} />
+                <Link className="text-link" aria-label={`${t.pricingPage.viewPricing} · ${service.title}`} href={servicePriceLink(locale, i)}>{t.pricingPage.viewPricing}</Link>
+              </div>
             </article>
           ))}
+          <p className="pricing-note">{t.pricingPage.scope}</p>
         </div>
       </section>
       <section className="band band--sand band--compact">
@@ -235,7 +164,7 @@ export function ProductPage({ locale, t, id }: Localized & { id: SolutionId }) {
   return (
     <>
       <PageHero title={t.solutionDetails[id].headline} body={product.description} label={product.title} light>
-        <Link className="button button--gold" href={enquiryHref(locale, id)}>{id === "ai-business-administration" ? t.businessAdministration.cta : label.cta}</Link>
+        <ConsultationLink locale={locale} t={t} solution={id} />
         <Link className="button button--outline" href={localePath(locale, navigation.solutions)}>{label.back}</Link>
       </PageHero>
       <SolutionOverview locale={locale} t={t} id={id} />
@@ -262,13 +191,16 @@ export function ContactPage({ t }: Localized) {
   return (
     <>
       <PageHero title={t.contact.title} body={t.contact.description} label={t.shared.nav.contact} />
-      <section className="band band--sand">
+      <section id="enquiry" className="band band--sand band--compact" aria-labelledby="enquiry-title">
         <div className="wrap contact-layout">
           <div>
-            <h2>{t.contact.label}</h2>
-            <p>{t.contact.policy}</p>
+            <h2 id="enquiry-title">{t.contact.label}</h2>
+            <p id="enquiry-privacy">{t.contact.policy}</p>
           </div>
-          <EnquiryForm copy={t.contact} solutions={t.products.map((product, i) => ({ value: solutionIds[i], label: product.title }))} />
+          <EnquiryForm
+            copy={t.contact}
+            solutions={t.products.map((product, i) => ({ value: solutionIds[i], label: product.title }))}
+          />
         </div>
       </section>
     </>

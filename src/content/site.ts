@@ -18,12 +18,15 @@ export const navigation = {
   home: "/",
   services: "/services/",
   solutions: "/solutions/",
+  pricing: "/pricing/",
   cases: "/case-studies/",
   about: "/about/",
   contact: "/contact/",
 } as const;
 
 export const solutionPaths = solutionIds.map((id): SolutionPath => `/solutions/${id}/`);
+export const serviceIds = ["ai-quick-start", "custom-ai-solutions", "managed-ai-services"] as const;
+export const pricingSections = { implementation: "implementation", managed: "managed-ai-plans" } as const;
 export const paths = [...Object.values(navigation), ...solutionPaths, casePath, onboardingCasePath];
 export type Path = (typeof paths)[number];
 
@@ -37,6 +40,7 @@ export function solutionAt(path: Path) {
 
 export const heroImage = "/images/brand/aspen-architecture.webp";
 export const founderPortrait = { src: "/images/team/chloe-coach.webp", width: 1122, height: 1402 } as const;
+export const enquiryEmail = "hello@aspencareer.com";
 
 export function enquiryHref(locale: "en" | "zh", solution?: SolutionId) {
   const path = locale === "en" ? navigation.contact : `/zh${navigation.contact}`;
