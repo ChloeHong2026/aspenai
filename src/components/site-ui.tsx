@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
-import { enquiryHref, navigation, serviceIds, solutionPaths, type Path, type SolutionId } from "@/content/site";
+import { enquiryEmail, enquiryHref, navigation, serviceIds, solutionPaths, type Path, type SolutionId } from "@/content/site";
 import { htmlLang, localePath, type Dictionary, type Locale } from "@/i18n";
 
 export type Localized = { locale: Locale; t: Dictionary };
@@ -91,6 +91,7 @@ export function SiteFooter({ locale, t }: Localized) {
             <p className="footer-tagline">{footer.tagline}</p>
             <p>{footer.body}</p>
             <p>{footer.location}</p>
+            <p><a href={`mailto:${enquiryEmail}`}>{enquiryEmail}</a></p>
           </div>
           <nav aria-label={t.shared.nav.services}>
             <h2>{t.shared.nav.services}</h2>

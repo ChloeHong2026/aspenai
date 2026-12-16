@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { casePath, enquiryHref, navigation, serviceIds, solutionIds, solutionPaths, type SolutionId } from "@/content/site";
+import { casePath, enquiryEmail, enquiryHref, navigation, serviceIds, solutionIds, solutionPaths, type SolutionId } from "@/content/site";
 import { localePath } from "@/i18n";
 import EnquiryForm from "./enquiry-form";
 import { SolutionOverview } from "./solution-overview";
@@ -196,6 +196,7 @@ export function ContactPage({ t }: Localized) {
           <div>
             <h2 id="enquiry-title">{t.contact.label}</h2>
             <p id="enquiry-privacy">{t.contact.policy}</p>
+            <p><a className="text-link" href={`mailto:${enquiryEmail}`}>{enquiryEmail}</a></p>
           </div>
           <EnquiryForm
             copy={t.contact}
